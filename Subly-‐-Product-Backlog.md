@@ -23,8 +23,6 @@ A user story is **done** when:
 - [ ] Code is reviewed and approved by at least 1 other team member (pull request)
 - [ ] Unit tests cover new logic, integration tests cover new pages/endpoints, and all tests pass
 - [ ] Merged into `main`
-- [ ] The merged `main` builds and runs
-- [ ] No passwords are stored in plain text
 - [ ] No open bugs reported against this story
 - [ ] Accepted by the Product Owner
 
