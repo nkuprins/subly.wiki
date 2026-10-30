@@ -6,7 +6,7 @@
 The backlog is ordered by business value: the most important stories are at the top.
 Priorities use **MoSCoW**:
 - **Must have** – without it Subly doesn't work; we commit to delivering all of these
-- **Should have** – important, done right after the Musts
+- **Should have** – important
 - **Could have** – nice extras, only if time allows
 - **Won't have** – agreed to leave out of this project
 
