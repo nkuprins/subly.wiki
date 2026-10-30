@@ -185,7 +185,7 @@ A user story is **done** when:
 **As a** user, **I want** subscriptions renewing in the next 7 days to be highlighted, **so that** I'm not surprised by a charge.
 
 **Acceptance criteria**
-- Subscriptions with a next payment date within 7 days are visually highlighted on the dashboard
+- Items in the upcoming payments list ([US-10](#us-10)) with a payment date within 7 days are highlighted
 - Subscriptions renewing in 8 or more days are not highlighted
 - The highlight shows how many days are left
 
@@ -273,6 +273,7 @@ A user story is **done** when:
 - Subscriptions with a trial end date within 7 days show a "trial ends soon" warning
 - The warning shows the trial end date and the price after the trial
 - After the trial end date, the warning disappears
+- If the trial ends on the next payment date, only the "trial ends soon" warning is shown, not the renewal highlight ([US-12](#us-12))
 
 ### <a id="us-33"></a>US-33 Profile settings page
 **As a** user, **I want** a profile settings page, **so that** I can see and change my account details in one place.
@@ -300,7 +301,7 @@ A user story is **done** when:
 - Fixed exchange rates to EUR are stored in the database (seeded)
 - Every total converts each subscription to EUR before adding it up
 - The subscription list still shows the original price and currency
-- Conversion results are rounded to 2 decimal places
+- Converted amounts follow the rounding rule in [US-08](#us-08) (full precision, rounded only when shown)
 
 ### <a id="us-17"></a>US-17 Choose my display currency
 **As a** user, **I want to** choose the currency my totals are shown in, **so that** I see my spending in the currency I use.
@@ -385,7 +386,7 @@ A user story is **done** when:
 **As a** user, **I want to** see a chart of my spending per month, **so that** I can see whether I spend more or less over time.
 
 **Acceptance criteria**
-- A chart shows the total paid per month for the last 12 months
+- A chart shows the total paid per month for the last 12 months, based on payment records ([US-24](#us-24))
 - Amounts are shown in my display currency
 
 ### <a id="us-26"></a>US-26 Live exchange rates from an external API
