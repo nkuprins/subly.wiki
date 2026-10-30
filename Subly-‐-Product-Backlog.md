@@ -8,9 +8,9 @@ Priorities use **MoSCoW**:
 - **Must have** – without it Subly doesn't work; we commit to delivering all of these
 - **Should have** – important, done right after the Musts
 - **Could have** – nice extras, only if time allows
-- **Won't have (this time)** – agreed to leave out of this project
+- **Won't have** – agreed to leave out of this project
 
-**Story points (SP)** are estimated by the development team with Planning Poker during Backlog Refinement, so items are ready before Sprint Planning (`?` = not estimated yet).
+**Story points (SP)** are estimated by the development team (`?` = not estimated yet).
 
 ---
 
@@ -22,10 +22,9 @@ A user story is **done** when:
 - [ ] Code is reviewed and approved by at least 1 other team member (pull request)
 - [ ] Unit tests cover new logic, integration tests cover new pages/endpoints, and all tests pass
 - [ ] Merged into `main`
-- [ ] The merged `main` builds and runs (integrated with the rest of Subly)
-- [ ] User-facing changes are documented (e.g. README / user guide)
-- [ ] No known bugs in the feature
-- [ ] Accepted by the Product Owner (during the Sprint, before the Sprint Review)
+- [ ] The merged `main` builds and runs
+- [ ] No known bugs
+- [ ] Accepted by the Product Owner
 
 ---
 
