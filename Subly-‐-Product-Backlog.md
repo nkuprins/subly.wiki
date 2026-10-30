@@ -25,7 +25,7 @@ A user story is **done** when:
 - [ ] Merged into `main`
 - [ ] The merged `main` builds and runs
 - [ ] No passwords are stored in plain text
-- [ ] No known bugs
+- [ ] No open bugs reported against this story
 - [ ] Accepted by the Product Owner
 
 ---
@@ -118,7 +118,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- An admin account exists from the first start, without signing up
+- An admin can log in from the first start without registering
 - An admin home page exists (a placeholder until [US-14](#us-14) and [US-15](#us-15) add content)
 - Only users with the ADMIN role can open admin pages
 - A USER who opens an admin page sees an "access denied" page
@@ -133,7 +133,7 @@ A user story is **done** when:
 - All fields above are required
 - Categories are chosen from a predefined list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them ([US-14](#us-14))
 - Until currency conversion ([US-18](#us-18)) is done, only EUR can be selected
-- Optional: free trial end date; it cannot be after the next payment date
+- Optional: a "Free trial" checkbox; if ticked, the trial ends on the next payment date
 - Price must be greater than 0 and have at most 2 decimal places
 - Next payment date cannot be in the past
 - After saving, the subscription appears in my list
@@ -231,7 +231,8 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - An admin can add, edit and delete catalogue services
-- Each service has a name, logo, category and default price with currency
+- Each service has a name, logo, category, default price with currency, and billing cycle (monthly / yearly)
+- Until currency conversion ([US-18](#us-18)) is done, only EUR can be selected
 - Service names must be unique
 - Changing a service's default price does not change existing subscriptions
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
@@ -245,8 +246,8 @@ A user story is **done** when:
 
 - The "add subscription" form lets me search and choose a catalogue service
 - Search matches part of the service name, ignoring upper/lower case
-- Choosing a service pre-fills its name, category, price and currency
-- The subscription shows the service's logo in my list and counts as that service in statistics
+- Choosing a service pre-fills its name, category, price, currency and billing cycle
+- The subscription shows the service's logo in my list
 - I can still change the pre-filled price
 - I can still add a custom subscription that is not in the catalogue
 
@@ -284,6 +285,7 @@ A user story is **done** when:
 
 - The price is split equally between the owner and all members who accepted
 - If the price can't be split into equal cents, the owner pays the leftover cent(s) (e.g. 10.00 € split 3 ways: the owner pays 3.34 €, members 3.33 € each)
+- Shares are in whole cents, and totals use each person's share (e.g. a 100.00 € yearly plan split 3 ways: a member's share is 33.33 € per year, shown as 2.78 € per month)
 - The owner and all members see the full split: the full price, every person in the plan and each person's share
 - Each person's dashboard totals count only their own share
 - In members' subscription lists and upcoming payments, the price shown is their own share
@@ -310,10 +312,10 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- Subscriptions with a trial end date within 7 days show a "trial ends soon" warning
-- The warning shows the trial end date and the price after the trial
-- After the trial end date, the warning disappears
-- If the trial ends on the next payment date, only the "trial ends soon" warning is shown, not the renewal highlight ([US-12](#us-12))
+- Free trial subscriptions with a next payment date within 7 days show a "trial ends soon" warning
+- The warning shows the date the trial ends and the price after the trial
+- A free trial shows only this warning, not the renewal highlight ([US-12](#us-12))
+- After the trial ends, the subscription is no longer a free trial, so the warning does not come back
 
 ### <a id="us-33"></a>US-33 Profile settings page
 
@@ -343,7 +345,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- Subscriptions can now be added in EUR, USD or GBP (replaces the EUR-only rule in [US-04](#us-04))
+- Subscriptions can now be added in EUR, USD or GBP (replaces the EUR-only rule in [US-04](#us-04) and [US-15](#us-15))
 - Conversion uses fixed exchange rates (not live ones)
 - Totals include subscriptions in any supported currency, converted to EUR
 - The subscription list still shows the original price and currency
@@ -355,7 +357,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- At registration the display currency is EUR by default
+- Every user's display currency is EUR until they change it
 - I can change my display currency in my profile settings
 - I can choose any currency supported by [US-18](#us-18) (EUR, USD, GBP)
 - All totals on the dashboard use my display currency instead of EUR
@@ -377,6 +379,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - A member can leave a shared plan they accepted
+- Someone who left can be invited again ([US-21](#us-21))
 - The app asks for confirmation before leaving
 - After leaving, the subscription disappears from my list and my totals
 - The split is recalculated for the remaining people
@@ -391,6 +394,7 @@ A user story is **done** when:
 - The owner can remove any member who accepted, and cancel any pending invitation
 - The app asks for confirmation before removing
 - The removed member no longer sees the subscription in their list or totals
+- A removed member can be invited again ([US-21](#us-21))
 - The split is recalculated for the remaining people
 
 ### <a id="us-19"></a>US-19 Cancel a subscription and keep it in history
@@ -399,10 +403,9 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- The cancellation date is shown in the History list
-- Cancelled subscriptions are no longer included in totals, the category breakdown, upcoming payments, renewal highlights or trial warnings
-- A cancelled subscription no longer shows a next payment date ([US-11](#us-11))
-- Cancelled subscriptions are shown in a separate "History" list
+- The app asks for confirmation before cancelling
+- After cancelling, no more payments are expected: it is no longer included in totals, the category breakdown, upcoming payments, renewal highlights or trial warnings
+- It stays in my list as "Cancelled, ends on [date]" until the end of the period I already paid for (its next payment date), then moves to a separate "History" list that shows the date it ended
 - Only the owner can cancel a shared subscription; it is then no longer counted for members either
 
 ### <a id="us-20"></a>US-20 See how much I saved since cancelling
@@ -412,7 +415,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - Each cancelled subscription shows "You saved X since cancelling"
-- Savings = price times the number of payments that would have happened since the cancellation date
+- Savings = price times the number of payments that would have happened from the end date on (the end date counts, because that payment was skipped; e.g. a 10.00 € monthly plan that ended on 5 Feb shows 20.00 € saved on 6 Mar)
 - For a shared subscription, savings use my own share instead of the full price
 - The dashboard shows the total savings across all cancelled subscriptions
 
@@ -439,7 +442,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- Each time a payment date passes ([US-11](#us-11)), the payment is added to my payment history at the price at that time
+- My payment history has one entry per past payment date, at the price I paid then
 - I can see a list of my past payments; each shows service, date, amount and currency
 - For a shared subscription, each person's history shows their own share as the amount
 
@@ -469,6 +472,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - Shows the most popular services (by number of active subscriptions)
+- Popularity counts only subscriptions picked from the catalogue ([US-16](#us-16)); custom ones are not counted
 - Shows the average monthly spend per user (counting each user's own share of shared plans)
 - Shows the total number of users and active subscriptions
 
