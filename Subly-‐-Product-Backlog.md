@@ -105,7 +105,7 @@ A user story is **done** when:
 - A user can log in with email (or username) and password
 - Wrong credentials show an error message without saying which field was wrong
 - After login the user is taken to their dashboard
-- After logout, protected pages are no longer accessible
+- A visitor who is not logged in (or has logged out) is sent to the login page when opening any protected page
 
 ### <a id="us-03"></a>US-03 Role-based access (USER / ADMIN)
 **As an** admin, **I want** admin pages to be restricted to admins, **so that** normal users cannot change categories or the service catalogue.
@@ -115,8 +115,6 @@ A user story is **done** when:
 - An admin home page exists (a placeholder until [US-14](#us-14) and [US-15](#us-15) add content)
 - Only users with the ADMIN role can open admin pages
 - A USER who opens an admin page gets an "access denied" response
-- A visitor who is not logged in is sent to the login page
-
 ### <a id="us-04"></a>US-04 Add a subscription
 **As a** user, **I want to** add a subscription, **so that** I can track what I pay.
 
