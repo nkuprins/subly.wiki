@@ -41,7 +41,7 @@ A user story is **done** when:
 | 7 | US-07 | Delete a subscription | Subscriptions | Must | ? |
 | 8 | US-08 | See my monthly and yearly total | Dashboard | Must | ? |
 | 9 | US-10 | See upcoming payments | Dashboard | Must | ? |
-| 10 | US-11 | Next payment date moves forward automatically | Subscriptions | Must | ? |
+| 10 | US-11 | Always show the correct next payment date | Subscriptions | Must | ? |
 | 11 | US-12 | Highlight renewals in the next 7 days | Reminders | Must | ? |
 | 12 | US-14 | Admin manages categories | Admin | Must | ? |
 | 13 | US-15 | Admin manages the service catalogue | Admin | Must | ? |
@@ -174,12 +174,12 @@ A user story is **done** when:
 - Each item shows service name, price and payment date
 - If nothing is due in the next 30 days, a "No payments in the next 30 days" message is shown
 
-### US-11 Next payment date moves forward automatically
+### US-11 Always show the correct next payment date
 **As a** user, **I want** the next payment date to update by itself, **so that** I don't have to change it after every payment.
 
 **Acceptance criteria**
-- A daily job checks all subscriptions
-- When the next payment date is before today, it moves forward by 1 month (monthly) or 1 year (yearly), repeating until it is today or later (missed days are caught up)
+- The next payment date shown is always today or later, without me editing it
+- It follows my first payment date: the same day every month (monthly) or the same date every year (yearly)
 - The original day of the month is kept: 31 Jan → 28/29 Feb → 31 Mar → 30 Apr
 - A yearly plan on 29 Feb moves to 28 Feb in non-leap years
 
@@ -341,7 +341,7 @@ A user story is **done** when:
 **Acceptance criteria**
 - A "cancel" action stores the cancellation date
 - Cancelled subscriptions are no longer included in totals, upcoming payments or reminders
-- The daily job (US-11) no longer moves its payment date
+- A cancelled subscription no longer shows a next payment date (US-11)
 - Cancelled subscriptions are shown in a separate "History" list
 - If the subscription is shared, it is no longer counted for members either
 
@@ -372,7 +372,7 @@ A user story is **done** when:
 **As a** user, **I want** every renewal to be recorded, **so that** I can see what I paid in the past.
 
 **Acceptance criteria**
-- When the daily job moves the next payment date forward (US-11), it saves a payment record
+- Each time a payment date passes (US-11), a payment record is saved with the price at that time
 - A payment record has the subscription, date, amount and currency
 - I can see a list of my past payments
 
