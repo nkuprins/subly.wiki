@@ -161,7 +161,7 @@ A user story is **done** when:
 **Acceptance criteria**
 - Monthly total = monthly subscriptions + (yearly subscriptions ÷ 12)
 - Yearly total = (monthly subscriptions × 12) + yearly subscriptions
-- Totals are shown in EUR (in my display currency once US-17 and US-18 are done)
+- Totals are shown in EUR
 - Totals are calculated at full precision and rounded to 2 decimal places only when shown (e.g. one yearly plan of 100.00 € → monthly 8.33 €)
 - The monthly total is labelled as an average ("≈ per month"), since yearly plans are spread over 12 months
 - Subscriptions still in a free trial are included at their after-trial price
@@ -179,7 +179,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 - The next payment date shown is always today or later, without me editing it
-- It follows my first payment date: the same day every month (monthly) or the same date every year (yearly)
+- It follows the payment date I entered (US-04): the same day every month (monthly) or the same date every year (yearly)
 - The original day of the month is kept: 31 Jan → 28/29 Feb → 31 Mar → 30 Apr
 - A yearly plan on 29 Feb moves to 28 Feb in non-leap years
 
@@ -197,7 +197,7 @@ A user story is **done** when:
 **Acceptance criteria**
 - An admin can add, rename and delete categories
 - Category names must be unique
-- A category that is used by subscriptions or catalogue services cannot be deleted (an error message explains why)
+- A category that is used by subscriptions cannot be deleted (an error message explains why)
 - The seeded categories from US-04 can be renamed and deleted like any other
 
 ### US-15 Admin manages the service catalogue
@@ -209,6 +209,7 @@ A user story is **done** when:
 - Service names must be unique
 - Changing a service's default price does not change existing subscriptions
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
+- A category that is used by catalogue services cannot be deleted either (extends the rule in US-14)
 
 ### US-16 Pick a service from the catalogue
 **As a** user, **I want to** pick a service from the catalogue when adding a subscription, **so that** I don't have to type everything myself.
@@ -229,8 +230,8 @@ A user story is **done** when:
 - Inviting an unknown user, or yourself, shows an error message
 - The owner cannot invite someone who is already a member or has a pending invitation; someone who declined can be invited again
 - The invited user sees the pending invitation on their dashboard (service, owner, full price)
-- The owner sees each invitation's status (pending / accepted / declined)
-- Only the owner can edit, delete or invite people to the subscription; if the owner deletes it, it disappears for all members
+- The owner sees the list of pending invitations
+- Only the owner can invite people to the subscription
 
 ### US-22 Accept or decline a shared plan invitation
 **As an** invited user, **I want to** accept or decline an invitation, **so that** I only join plans I really share.
@@ -238,7 +239,10 @@ A user story is **done** when:
 **Acceptance criteria**
 - An invited user can accept or decline a pending invitation
 - After accepting, the shared subscription appears in my list
-- After declining, the invitation disappears and the owner sees it was declined
+- After declining, the invitation disappears for me
+- The owner sees each invitation's new status (accepted / declined)
+- Members cannot edit or delete the shared subscription; only the owner can
+- If the owner deletes the subscription, it disappears for all members
 
 ### US-23 See the split of a shared subscription
 **As a** member of a shared plan, **I want to** see how the cost is split, **so that** everyone knows who pays how much.
@@ -262,6 +266,7 @@ A user story is **done** when:
 - The dashboard shows the monthly cost per category (e.g. Streaming, Music, Gym)
 - Each category also shows its percentage of the monthly total
 - Categories with no subscriptions are not shown
+- For shared subscriptions, only my own share counts (US-23)
 
 ### US-13 Warn before a free trial becomes paid
 **As a** user, **I want to** be warned before a free trial ends, **so that** I can cancel it in time if I don't want it.
@@ -295,7 +300,7 @@ A user story is **done** when:
 **Acceptance criteria**
 - Subscriptions can now be added in EUR, USD or GBP (replaces the EUR-only rule in US-04)
 - Fixed exchange rates to EUR are stored in the database (seeded)
-- Every total converts each subscription to EUR (to my display currency once US-17 is done)
+- Every total converts each subscription to EUR before adding it up
 - The subscription list still shows the original price and currency
 - Conversion results are rounded to 2 decimal places
 
@@ -305,8 +310,8 @@ A user story is **done** when:
 **Acceptance criteria**
 - At registration the display currency is EUR by default
 - I can change my display currency in my profile settings
-- Supported currencies: at least EUR, USD and GBP
-- All totals on the dashboard use my display currency
+- I can choose any currency supported by US-18 (EUR, USD, GBP)
+- All totals on the dashboard use my display currency instead of EUR
 
 ### US-32 Admin updates exchange rates
 **As an** admin, **I want to** update the stored exchange rates, **so that** converted totals stay realistic without live rates.
@@ -340,10 +345,10 @@ A user story is **done** when:
 
 **Acceptance criteria**
 - A "cancel" action stores the cancellation date
-- Cancelled subscriptions are no longer included in totals, upcoming payments or reminders
+- Cancelled subscriptions are no longer included in totals, the category breakdown, upcoming payments, renewal highlights or trial warnings
 - A cancelled subscription no longer shows a next payment date (US-11)
 - Cancelled subscriptions are shown in a separate "History" list
-- If the subscription is shared, it is no longer counted for members either
+- Only the owner can cancel a shared subscription; it is then no longer counted for members either
 
 ### US-20 See how much I saved since cancelling
 **As a** user, **I want to** see how much money I saved by cancelling, **so that** I stay motivated to cut unused subscriptions.
@@ -351,6 +356,7 @@ A user story is **done** when:
 **Acceptance criteria**
 - Each cancelled subscription shows "You saved X since cancelling"
 - Savings = price × number of payments that would have happened since the cancellation date
+- For a shared subscription, savings use my own share instead of the full price
 - The dashboard shows the total savings across all cancelled subscriptions
 
 ---
@@ -374,6 +380,7 @@ A user story is **done** when:
 **Acceptance criteria**
 - Each time a payment date passes (US-11), a payment record is saved with the price at that time
 - A payment record has the subscription, date, amount and currency
+- For a shared subscription, each person gets a record with their own share as the amount
 - I can see a list of my past payments
 
 ### US-25 See my spending over time
@@ -396,7 +403,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 - Shows the most popular services (by number of active subscriptions)
-- Shows the average monthly spend per user
+- Shows the average monthly spend per user (counting each user's own share of shared plans)
 - Shows the total number of users and active subscriptions
 
 ### US-35 Reset a forgotten password
@@ -415,6 +422,7 @@ A user story is **done** when:
 - An email is sent 3 days before each renewal
 - A user can turn email reminders on or off in their profile settings
 - Each renewal sends at most one reminder email
+- Cancelled subscriptions (US-19) get no reminder emails
 
 ### US-36 Delete my account
 **As a** user, **I want to** delete my account, **so that** my data is removed when I stop using Subly.
