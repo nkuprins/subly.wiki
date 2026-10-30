@@ -23,6 +23,7 @@ A user story is **done** when:
 - [ ] Unit tests cover new logic, integration tests cover new pages/endpoints, and all tests pass
 - [ ] Merged into `main`
 - [ ] The merged `main` builds and runs
+- [ ] No passwords are stored in plain text
 - [ ] No known bugs
 - [ ] Accepted by the Product Owner
 
@@ -63,7 +64,7 @@ A user story is **done** when:
 | 29 | [US-29](#us-29) | Set a custom split for a shared subscription | Shared plans | Could | ? |
 | 30 | [US-24](#us-24) | Record payment history on each renewal | History & savings | Could | ? |
 | 31 | [US-25](#us-25) | See my spending over time | History & savings | Could | ? |
-| 32 | [US-26](#us-26) | Live exchange rates from an external API | Currency | Could | ? |
+| 32 | [US-26](#us-26) | Keep exchange rates up to date automatically | Currency | Could | ? |
 | 33 | [US-27](#us-27) | Admin views platform statistics | Admin | Could | ? |
 | 34 | [US-35](#us-35) | Reset a forgotten password | Accounts | Could | ? |
 | 35 | [US-28](#us-28) | Email reminders before renewals | Reminders | Could | ? |
@@ -95,7 +96,6 @@ A user story is **done** when:
 - Registration requires a username, an email and a password
 - Email and username must be unique; a duplicate shows an error message
 - Password must be 15 to 64 characters long
-- Passwords are stored hashed, never in plain text
 - New accounts get the USER role
 
 ### <a id="us-02"></a>US-02 Log in and log out
@@ -111,17 +111,17 @@ A user story is **done** when:
 **As an** admin, **I want** admin pages to be restricted to admins, **so that** normal users cannot change categories or the service catalogue.
 
 **Acceptance criteria**
-- One ADMIN account is created on first start-up (credentials from configuration)
+- An admin account exists from the first start, without signing up
 - An admin home page exists (a placeholder until [US-14](#us-14) and [US-15](#us-15) add content)
 - Only users with the ADMIN role can open admin pages
-- A USER who opens an admin page gets an "access denied" response
+- A USER who opens an admin page sees an "access denied" page
 ### <a id="us-04"></a>US-04 Add a subscription
 **As a** user, **I want to** add a subscription, **so that** I can track what I pay.
 
 **Acceptance criteria**
 - Fields: service name, category, price, currency, billing cycle (monthly / yearly), next payment date
 - All fields above are required
-- Categories are chosen from a seeded list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them ([US-14](#us-14))
+- Categories are chosen from a predefined list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them ([US-14](#us-14))
 - Until currency conversion ([US-18](#us-18)) is done, only EUR can be selected
 - Optional: free trial end date; it cannot be after the next payment date
 - Price must be greater than 0 and have at most 2 decimal places
@@ -196,14 +196,14 @@ A user story is **done** when:
 - An admin can add, rename and delete categories
 - Category names must be unique
 - A category that is used by subscriptions cannot be deleted (an error message explains why)
-- The seeded categories from [US-04](#us-04) can be renamed and deleted like any other
+- The predefined categories from [US-04](#us-04) can be renamed and deleted like any other
 
 ### <a id="us-15"></a>US-15 Admin manages the service catalogue
 **As an** admin, **I want to** manage a catalogue of popular services, **so that** users can add subscriptions quickly.
 
 **Acceptance criteria**
 - An admin can add, edit and delete catalogue services
-- Each service has a name, logo (image URL), category and default price with currency
+- Each service has a name, logo, category and default price with currency
 - Service names must be unique
 - Changing a service's default price does not change existing subscriptions
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
@@ -216,7 +216,7 @@ A user story is **done** when:
 - The "add subscription" form lets me search and choose a catalogue service
 - Search matches part of the service name, ignoring upper/lower case
 - Choosing a service pre-fills its name, category, price and currency
-- The subscription stays linked to the catalogue service and shows its logo in my list
+- The subscription shows the service's logo in my list and counts as that service in statistics
 - I can still change the pre-filled price
 - I can still add a custom subscription that is not in the catalogue
 
@@ -298,8 +298,8 @@ A user story is **done** when:
 
 **Acceptance criteria**
 - Subscriptions can now be added in EUR, USD or GBP (replaces the EUR-only rule in [US-04](#us-04))
-- Fixed exchange rates to EUR are stored in the database (seeded)
-- Every total converts each subscription to EUR before adding it up
+- Conversion uses fixed exchange rates (not live ones)
+- Totals include subscriptions in any supported currency, converted to EUR
 - The subscription list still shows the original price and currency
 - Converted amounts follow the rounding rule in [US-08](#us-08) (full precision, rounded only when shown)
 
@@ -313,7 +313,7 @@ A user story is **done** when:
 - All totals on the dashboard use my display currency instead of EUR
 
 ### <a id="us-32"></a>US-32 Admin updates exchange rates
-**As an** admin, **I want to** update the stored exchange rates, **so that** converted totals stay realistic without live rates.
+**As an** admin, **I want to** update the fixed exchange rates, **so that** converted totals stay realistic without live rates.
 
 **Acceptance criteria**
 - An admin can view and edit the rate to EUR for each supported currency
@@ -343,7 +343,7 @@ A user story is **done** when:
 **As a** user, **I want to** mark a subscription as cancelled instead of deleting it, **so that** I keep a record of it.
 
 **Acceptance criteria**
-- A "cancel" action stores the cancellation date
+- The cancellation date is shown in the History list
 - Cancelled subscriptions are no longer included in totals, the category breakdown, upcoming payments, renewal highlights or trial warnings
 - A cancelled subscription no longer shows a next payment date ([US-11](#us-11))
 - Cancelled subscriptions are shown in a separate "History" list
@@ -377,25 +377,24 @@ A user story is **done** when:
 **As a** user, **I want** every renewal to be recorded, **so that** I can see what I paid in the past.
 
 **Acceptance criteria**
-- Each time a payment date passes ([US-11](#us-11)), a payment record is saved with the price at that time
-- A payment record has the subscription, date, amount and currency
-- For a shared subscription, each person gets a record with their own share as the amount
-- I can see a list of my past payments
+- Each time a payment date passes ([US-11](#us-11)), the payment is added to my payment history at the price at that time
+- I can see a list of my past payments; each shows service, date, amount and currency
+- For a shared subscription, each person's history shows their own share as the amount
 
 ### <a id="us-25"></a>US-25 See my spending over time
 **As a** user, **I want to** see a chart of my spending per month, **so that** I can see whether I spend more or less over time.
 
 **Acceptance criteria**
-- A chart shows the total paid per month for the last 12 months, based on payment records ([US-24](#us-24))
+- A chart shows the total paid per month for the last 12 months, based on my payment history ([US-24](#us-24))
 - Amounts are shown in my display currency
 
-### <a id="us-26"></a>US-26 Live exchange rates from an external API
+### <a id="us-26"></a>US-26 Keep exchange rates up to date automatically
 **As a** user, **I want** exchange rates to be up to date, **so that** my converted totals are accurate.
 
 **Acceptance criteria**
-- Rates are fetched from an external API (e.g. Frankfurter) once a day
-- Fetched rates replace the stored rates, including admin edits from [US-32](#us-32)
-- If the API is unavailable, the last stored rates are used and an error is logged
+- Exchange rates update automatically every day
+- New rates replace the current ones, including admin edits from [US-32](#us-32)
+- If the update fails, the last known rates are used
 
 ### <a id="us-27"></a>US-27 Admin views platform statistics
 **As an** admin, **I want to** see platform statistics, **so that** I understand how Subly is used.
