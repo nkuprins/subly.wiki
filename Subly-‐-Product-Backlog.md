@@ -32,42 +32,42 @@ A user story is **done** when:
 
 | Rank | ID | Story | Epic | Priority | SP |
 |---|---|---|---|---|---|
-| 1 | US-01 | Register an account | Accounts | Must | ? |
-| 2 | US-02 | Log in and log out | Accounts | Must | ? |
-| 3 | US-03 | Role-based access (USER / ADMIN) | Accounts | Must | ? |
-| 4 | US-04 | Add a subscription | Subscriptions | Must | ? |
-| 5 | US-05 | View my subscriptions | Subscriptions | Must | ? |
-| 6 | US-06 | Edit a subscription | Subscriptions | Must | ? |
-| 7 | US-07 | Delete a subscription | Subscriptions | Must | ? |
-| 8 | US-08 | See my monthly and yearly total | Dashboard | Must | ? |
-| 9 | US-10 | See upcoming payments | Dashboard | Must | ? |
-| 10 | US-11 | Always show the correct next payment date | Subscriptions | Must | ? |
-| 11 | US-12 | Highlight renewals in the next 7 days | Reminders | Must | ? |
-| 12 | US-14 | Admin manages categories | Admin | Must | ? |
-| 13 | US-15 | Admin manages the service catalogue | Admin | Must | ? |
-| 14 | US-16 | Pick a service from the catalogue | Subscriptions | Must | ? |
-| 15 | US-21 | Invite users to a shared subscription | Shared plans | Must | ? |
-| 16 | US-22 | Accept or decline a shared plan invitation | Shared plans | Must | ? |
-| 17 | US-23 | See the split of a shared subscription | Shared plans | Must | ? |
-| 18 | US-09 | See cost breakdown by category | Dashboard | Should | ? |
-| 19 | US-13 | Warn before a free trial becomes paid | Reminders | Should | ? |
-| 20 | US-33 | Profile settings page | Accounts | Should | ? |
-| 21 | US-34 | Change my password | Accounts | Should | ? |
-| 22 | US-18 | Convert prices with fixed exchange rates | Currency | Should | ? |
-| 23 | US-17 | Choose my display currency | Currency | Should | ? |
-| 24 | US-32 | Admin updates exchange rates | Currency | Should | ? |
-| 25 | US-30 | Leave a shared plan | Shared plans | Should | ? |
-| 26 | US-31 | Owner removes a member from a shared plan | Shared plans | Should | ? |
-| 27 | US-19 | Cancel a subscription and keep it in history | History & savings | Should | ? |
-| 28 | US-20 | See how much I saved since cancelling | History & savings | Should | ? |
-| 29 | US-29 | Set a custom split for a shared subscription | Shared plans | Could | ? |
-| 30 | US-24 | Record payment history on each renewal | History & savings | Could | ? |
-| 31 | US-25 | See my spending over time | History & savings | Could | ? |
-| 32 | US-26 | Live exchange rates from an external API | Currency | Could | ? |
-| 33 | US-27 | Admin views platform statistics | Admin | Could | ? |
-| 34 | US-35 | Reset a forgotten password | Accounts | Could | ? |
-| 35 | US-28 | Email reminders before renewals | Reminders | Could | ? |
-| 36 | US-36 | Delete my account | Accounts | Could | ? |
+| 1 | [US-01](#us-01) | Register an account | Accounts | Must | ? |
+| 2 | [US-02](#us-02) | Log in and log out | Accounts | Must | ? |
+| 3 | [US-03](#us-03) | Role-based access (USER / ADMIN) | Accounts | Must | ? |
+| 4 | [US-04](#us-04) | Add a subscription | Subscriptions | Must | ? |
+| 5 | [US-05](#us-05) | View my subscriptions | Subscriptions | Must | ? |
+| 6 | [US-06](#us-06) | Edit a subscription | Subscriptions | Must | ? |
+| 7 | [US-07](#us-07) | Delete a subscription | Subscriptions | Must | ? |
+| 8 | [US-08](#us-08) | See my monthly and yearly total | Dashboard | Must | ? |
+| 9 | [US-10](#us-10) | See upcoming payments | Dashboard | Must | ? |
+| 10 | [US-11](#us-11) | Always show the correct next payment date | Subscriptions | Must | ? |
+| 11 | [US-12](#us-12) | Highlight renewals in the next 7 days | Reminders | Must | ? |
+| 12 | [US-14](#us-14) | Admin manages categories | Admin | Must | ? |
+| 13 | [US-15](#us-15) | Admin manages the service catalogue | Admin | Must | ? |
+| 14 | [US-16](#us-16) | Pick a service from the catalogue | Subscriptions | Must | ? |
+| 15 | [US-21](#us-21) | Invite users to a shared subscription | Shared plans | Must | ? |
+| 16 | [US-22](#us-22) | Accept or decline a shared plan invitation | Shared plans | Must | ? |
+| 17 | [US-23](#us-23) | See the split of a shared subscription | Shared plans | Must | ? |
+| 18 | [US-09](#us-09) | See cost breakdown by category | Dashboard | Should | ? |
+| 19 | [US-13](#us-13) | Warn before a free trial becomes paid | Reminders | Should | ? |
+| 20 | [US-33](#us-33) | Profile settings page | Accounts | Should | ? |
+| 21 | [US-34](#us-34) | Change my password | Accounts | Should | ? |
+| 22 | [US-18](#us-18) | Convert prices with fixed exchange rates | Currency | Should | ? |
+| 23 | [US-17](#us-17) | Choose my display currency | Currency | Should | ? |
+| 24 | [US-32](#us-32) | Admin updates exchange rates | Currency | Should | ? |
+| 25 | [US-30](#us-30) | Leave a shared plan | Shared plans | Should | ? |
+| 26 | [US-31](#us-31) | Owner removes a member from a shared plan | Shared plans | Should | ? |
+| 27 | [US-19](#us-19) | Cancel a subscription and keep it in history | History & savings | Should | ? |
+| 28 | [US-20](#us-20) | See how much I saved since cancelling | History & savings | Should | ? |
+| 29 | [US-29](#us-29) | Set a custom split for a shared subscription | Shared plans | Could | ? |
+| 30 | [US-24](#us-24) | Record payment history on each renewal | History & savings | Could | ? |
+| 31 | [US-25](#us-25) | See my spending over time | History & savings | Could | ? |
+| 32 | [US-26](#us-26) | Live exchange rates from an external API | Currency | Could | ? |
+| 33 | [US-27](#us-27) | Admin views platform statistics | Admin | Could | ? |
+| 34 | [US-35](#us-35) | Reset a forgotten password | Accounts | Could | ? |
+| 35 | [US-28](#us-28) | Email reminders before renewals | Reminders | Could | ? |
+| 36 | [US-36](#us-36) | Delete my account | Accounts | Could | ? |
 
 ---
 
@@ -88,17 +88,17 @@ A user story is **done** when:
 
 ## User stories – Must have
 
-### US-01 Register an account
+### <a id="us-01"></a>US-01 Register an account
 **As a** new visitor, **I want to** create an account, **so that** my subscriptions are saved and private.
 
 **Acceptance criteria**
 - Registration requires a username, an email and a password
 - Email and username must be unique; a duplicate shows an error message
-- Password must be at least 8 characters
+- Password must be 15 to 64 characters long
 - Passwords are stored hashed, never in plain text
 - New accounts get the USER role
 
-### US-02 Log in and log out
+### <a id="us-02"></a>US-02 Log in and log out
 **As a** registered user, **I want to** log in and log out, **so that** only I can see my subscriptions.
 
 **Acceptance criteria**
@@ -107,30 +107,30 @@ A user story is **done** when:
 - After login the user is taken to their dashboard
 - After logout, protected pages are no longer accessible
 
-### US-03 Role-based access (USER / ADMIN)
+### <a id="us-03"></a>US-03 Role-based access (USER / ADMIN)
 **As an** admin, **I want** admin pages to be restricted to admins, **so that** normal users cannot change categories or the service catalogue.
 
 **Acceptance criteria**
 - One ADMIN account is created on first start-up (credentials from configuration)
-- An admin home page exists (a placeholder until US-14 and US-15 add content)
+- An admin home page exists (a placeholder until [US-14](#us-14) and [US-15](#us-15) add content)
 - Only users with the ADMIN role can open admin pages
 - A USER who opens an admin page gets an "access denied" response
 - A visitor who is not logged in is sent to the login page
 
-### US-04 Add a subscription
+### <a id="us-04"></a>US-04 Add a subscription
 **As a** user, **I want to** add a subscription, **so that** I can track what I pay.
 
 **Acceptance criteria**
 - Fields: service name, category, price, currency, billing cycle (monthly / yearly), next payment date
 - All fields above are required
-- Categories are chosen from a seeded list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them (US-14)
-- Until currency conversion (US-18) is done, only EUR can be selected
+- Categories are chosen from a seeded list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them ([US-14](#us-14))
+- Until currency conversion ([US-18](#us-18)) is done, only EUR can be selected
 - Optional: free trial end date; it cannot be after the next payment date
 - Price must be greater than 0 and have at most 2 decimal places
 - Next payment date cannot be in the past
 - After saving, the subscription appears in my list
 
-### US-05 View my subscriptions
+### <a id="us-05"></a>US-05 View my subscriptions
 **As a** user, **I want to** see a list of all my subscriptions, **so that** I have everything in one place.
 
 **Acceptance criteria**
@@ -138,16 +138,16 @@ A user story is **done** when:
 - The list shows only my own subscriptions
 - An empty list shows a message with a link to add a subscription
 
-### US-06 Edit a subscription
+### <a id="us-06"></a>US-06 Edit a subscription
 **As a** user, **I want to** edit a subscription, **so that** I can update it when the price or plan changes.
 
 **Acceptance criteria**
-- All fields from US-04 can be changed
-- The same validation rules as in US-04 apply
+- All fields from [US-04](#us-04) can be changed
+- The same validation rules as in [US-04](#us-04) apply
 - The dashboard totals update after saving
 - I can only edit my own subscriptions; trying to edit someone else's gives "access denied"
 
-### US-07 Delete a subscription
+### <a id="us-07"></a>US-07 Delete a subscription
 **As a** user, **I want to** delete a subscription, **so that** I can remove one I added by mistake.
 
 **Acceptance criteria**
@@ -155,7 +155,7 @@ A user story is **done** when:
 - A deleted subscription disappears from the list and the dashboard totals
 - I can only delete my own subscriptions; trying to delete someone else's gives "access denied"
 
-### US-08 See my monthly and yearly total
+### <a id="us-08"></a>US-08 See my monthly and yearly total
 **As a** user, **I want to** see my total monthly and yearly cost, **so that** I know how much I really spend.
 
 **Acceptance criteria**
@@ -166,7 +166,7 @@ A user story is **done** when:
 - The monthly total is labelled as an average ("≈ per month"), since yearly plans are spread over 12 months
 - Subscriptions still in a free trial are included at their after-trial price
 
-### US-10 See upcoming payments
+### <a id="us-10"></a>US-10 See upcoming payments
 **As a** user, **I want to** see my upcoming payments, **so that** I know what will be charged soon.
 
 **Acceptance criteria**
@@ -174,16 +174,16 @@ A user story is **done** when:
 - Each item shows service name, price and payment date
 - If nothing is due in the next 30 days, a "No payments in the next 30 days" message is shown
 
-### US-11 Always show the correct next payment date
+### <a id="us-11"></a>US-11 Always show the correct next payment date
 **As a** user, **I want** the next payment date to update by itself, **so that** I don't have to change it after every payment.
 
 **Acceptance criteria**
 - The next payment date shown is always today or later, without me editing it
-- It follows the payment date I entered (US-04): the same day every month (monthly) or the same date every year (yearly)
+- It follows the payment date I entered ([US-04](#us-04)): the same day every month (monthly) or the same date every year (yearly)
 - The original day of the month is kept: 31 Jan → 28/29 Feb → 31 Mar → 30 Apr
 - A yearly plan on 29 Feb moves to 28 Feb in non-leap years
 
-### US-12 Highlight renewals in the next 7 days
+### <a id="us-12"></a>US-12 Highlight renewals in the next 7 days
 **As a** user, **I want** subscriptions renewing in the next 7 days to be highlighted, **so that** I'm not surprised by a charge.
 
 **Acceptance criteria**
@@ -191,16 +191,16 @@ A user story is **done** when:
 - Subscriptions renewing in 8 or more days are not highlighted
 - The highlight shows how many days are left
 
-### US-14 Admin manages categories
+### <a id="us-14"></a>US-14 Admin manages categories
 **As an** admin, **I want to** create, edit and delete categories, **so that** subscriptions can be grouped.
 
 **Acceptance criteria**
 - An admin can add, rename and delete categories
 - Category names must be unique
 - A category that is used by subscriptions cannot be deleted (an error message explains why)
-- The seeded categories from US-04 can be renamed and deleted like any other
+- The seeded categories from [US-04](#us-04) can be renamed and deleted like any other
 
-### US-15 Admin manages the service catalogue
+### <a id="us-15"></a>US-15 Admin manages the service catalogue
 **As an** admin, **I want to** manage a catalogue of popular services, **so that** users can add subscriptions quickly.
 
 **Acceptance criteria**
@@ -209,9 +209,9 @@ A user story is **done** when:
 - Service names must be unique
 - Changing a service's default price does not change existing subscriptions
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
-- A category that is used by catalogue services cannot be deleted either (extends the rule in US-14)
+- A category that is used by catalogue services cannot be deleted either (extends the rule in [US-14](#us-14))
 
-### US-16 Pick a service from the catalogue
+### <a id="us-16"></a>US-16 Pick a service from the catalogue
 **As a** user, **I want to** pick a service from the catalogue when adding a subscription, **so that** I don't have to type everything myself.
 
 **Acceptance criteria**
@@ -222,7 +222,7 @@ A user story is **done** when:
 - I can still change the pre-filled price
 - I can still add a custom subscription that is not in the catalogue
 
-### US-21 Invite users to a shared subscription
+### <a id="us-21"></a>US-21 Invite users to a shared subscription
 **As a** subscription owner, **I want to** invite other users to a subscription, **so that** we can split the cost.
 
 **Acceptance criteria**
@@ -233,7 +233,7 @@ A user story is **done** when:
 - The owner sees the list of pending invitations
 - Only the owner can invite people to the subscription
 
-### US-22 Accept or decline a shared plan invitation
+### <a id="us-22"></a>US-22 Accept or decline a shared plan invitation
 **As an** invited user, **I want to** accept or decline an invitation, **so that** I only join plans I really share.
 
 **Acceptance criteria**
@@ -244,7 +244,7 @@ A user story is **done** when:
 - Members cannot edit or delete the shared subscription; only the owner can
 - If the owner deletes the subscription, it disappears for all members
 
-### US-23 See the split of a shared subscription
+### <a id="us-23"></a>US-23 See the split of a shared subscription
 **As a** member of a shared plan, **I want to** see how the cost is split, **so that** everyone knows who pays how much.
 
 **Acceptance criteria**
@@ -259,16 +259,16 @@ A user story is **done** when:
 
 ## User stories – Should have
 
-### US-09 See cost breakdown by category
+### <a id="us-09"></a>US-09 See cost breakdown by category
 **As a** user, **I want to** see how much I spend per category, **so that** I know where my money goes.
 
 **Acceptance criteria**
 - The dashboard shows the monthly cost per category (e.g. Streaming, Music, Gym)
 - Each category also shows its percentage of the monthly total
 - Categories with no subscriptions are not shown
-- For shared subscriptions, only my own share counts (US-23)
+- For shared subscriptions, only my own share counts ([US-23](#us-23))
 
-### US-13 Warn before a free trial becomes paid
+### <a id="us-13"></a>US-13 Warn before a free trial becomes paid
 **As a** user, **I want to** be warned before a free trial ends, **so that** I can cancel it in time if I don't want it.
 
 **Acceptance criteria**
@@ -276,7 +276,7 @@ A user story is **done** when:
 - The warning shows the trial end date and the price after the trial
 - After the trial end date, the warning disappears
 
-### US-33 Profile settings page
+### <a id="us-33"></a>US-33 Profile settings page
 **As a** user, **I want** a profile settings page, **so that** I can see and change my account details in one place.
 
 **Acceptance criteria**
@@ -285,35 +285,35 @@ A user story is **done** when:
 - I can change my email; it must stay unique (a duplicate shows an error message)
 - Only I can see and change my own profile
 
-### US-34 Change my password
+### <a id="us-34"></a>US-34 Change my password
 **As a** user, **I want to** change my password, **so that** I can keep my account secure.
 
 **Acceptance criteria**
 - In profile settings I can change my password by entering my current password and a new one
 - A wrong current password shows an error message
-- The new password must be at least 8 characters (same rule as US-01)
+- The new password follows the [US-01](#us-01) rules
 - After changing, I can log in only with the new password
 
-### US-18 Convert prices with fixed exchange rates
+### <a id="us-18"></a>US-18 Convert prices with fixed exchange rates
 **As a** user, **I want** subscriptions in other currencies to be converted, **so that** my totals are correct.
 
 **Acceptance criteria**
-- Subscriptions can now be added in EUR, USD or GBP (replaces the EUR-only rule in US-04)
+- Subscriptions can now be added in EUR, USD or GBP (replaces the EUR-only rule in [US-04](#us-04))
 - Fixed exchange rates to EUR are stored in the database (seeded)
 - Every total converts each subscription to EUR before adding it up
 - The subscription list still shows the original price and currency
 - Conversion results are rounded to 2 decimal places
 
-### US-17 Choose my display currency
+### <a id="us-17"></a>US-17 Choose my display currency
 **As a** user, **I want to** choose the currency my totals are shown in, **so that** I see my spending in the currency I use.
 
 **Acceptance criteria**
 - At registration the display currency is EUR by default
 - I can change my display currency in my profile settings
-- I can choose any currency supported by US-18 (EUR, USD, GBP)
+- I can choose any currency supported by [US-18](#us-18) (EUR, USD, GBP)
 - All totals on the dashboard use my display currency instead of EUR
 
-### US-32 Admin updates exchange rates
+### <a id="us-32"></a>US-32 Admin updates exchange rates
 **As an** admin, **I want to** update the stored exchange rates, **so that** converted totals stay realistic without live rates.
 
 **Acceptance criteria**
@@ -321,7 +321,7 @@ A user story is **done** when:
 - A rate must be greater than 0
 - Users' totals use the new rate straight away
 
-### US-30 Leave a shared plan
+### <a id="us-30"></a>US-30 Leave a shared plan
 **As a** member of a shared plan, **I want to** leave it, **so that** I stop paying a share of a plan I no longer use.
 
 **Acceptance criteria**
@@ -329,9 +329,9 @@ A user story is **done** when:
 - The app asks for confirmation before leaving
 - After leaving, the subscription disappears from my list and my totals
 - The split is recalculated for the remaining people
-- The owner cannot leave their own subscription (they can delete it instead, or cancel it once US-19 is done)
+- The owner cannot leave their own subscription (they can delete it instead, or cancel it once [US-19](#us-19) is done)
 
-### US-31 Owner removes a member from a shared plan
+### <a id="us-31"></a>US-31 Owner removes a member from a shared plan
 **As a** subscription owner, **I want to** remove a member, **so that** the split matches who really shares the plan.
 
 **Acceptance criteria**
@@ -340,17 +340,17 @@ A user story is **done** when:
 - The removed member no longer sees the subscription in their list or totals
 - The split is recalculated for the remaining people
 
-### US-19 Cancel a subscription and keep it in history
+### <a id="us-19"></a>US-19 Cancel a subscription and keep it in history
 **As a** user, **I want to** mark a subscription as cancelled instead of deleting it, **so that** I keep a record of it.
 
 **Acceptance criteria**
 - A "cancel" action stores the cancellation date
 - Cancelled subscriptions are no longer included in totals, the category breakdown, upcoming payments, renewal highlights or trial warnings
-- A cancelled subscription no longer shows a next payment date (US-11)
+- A cancelled subscription no longer shows a next payment date ([US-11](#us-11))
 - Cancelled subscriptions are shown in a separate "History" list
 - Only the owner can cancel a shared subscription; it is then no longer counted for members either
 
-### US-20 See how much I saved since cancelling
+### <a id="us-20"></a>US-20 See how much I saved since cancelling
 **As a** user, **I want to** see how much money I saved by cancelling, **so that** I stay motivated to cut unused subscriptions.
 
 **Acceptance criteria**
@@ -363,42 +363,42 @@ A user story is **done** when:
 
 ## User stories – Could have
 
-### US-29 Set a custom split for a shared subscription
+### <a id="us-29"></a>US-29 Set a custom split for a shared subscription
 **As a** subscription owner, **I want to** set a custom percentage for each member, **so that** the cost is split the way we actually pay.
 
 **Acceptance criteria**
-- The split is equal by default (US-23); the owner can switch to a custom split
+- The split is equal by default ([US-23](#us-23)); the owner can switch to a custom split
 - The owner sets a percentage for each accepted member
 - The owner's share is 100% minus the members' percentages
 - The members' percentages together cannot be more than 100%
 - When the price changes, the percentages stay the same and the amounts are recalculated
-- When a member leaves or is removed (US-30, US-31), their percentage goes back to the owner
+- When a member leaves or is removed ([US-30](#us-30), [US-31](#us-31)), their percentage goes back to the owner
 
-### US-24 Record payment history on each renewal
+### <a id="us-24"></a>US-24 Record payment history on each renewal
 **As a** user, **I want** every renewal to be recorded, **so that** I can see what I paid in the past.
 
 **Acceptance criteria**
-- Each time a payment date passes (US-11), a payment record is saved with the price at that time
+- Each time a payment date passes ([US-11](#us-11)), a payment record is saved with the price at that time
 - A payment record has the subscription, date, amount and currency
 - For a shared subscription, each person gets a record with their own share as the amount
 - I can see a list of my past payments
 
-### US-25 See my spending over time
+### <a id="us-25"></a>US-25 See my spending over time
 **As a** user, **I want to** see a chart of my spending per month, **so that** I can see whether I spend more or less over time.
 
 **Acceptance criteria**
 - A chart shows the total paid per month for the last 12 months
 - Amounts are shown in my display currency
 
-### US-26 Live exchange rates from an external API
+### <a id="us-26"></a>US-26 Live exchange rates from an external API
 **As a** user, **I want** exchange rates to be up to date, **so that** my converted totals are accurate.
 
 **Acceptance criteria**
 - Rates are fetched from an external API (e.g. Frankfurter) once a day
-- Fetched rates replace the stored rates, including admin edits from US-32
+- Fetched rates replace the stored rates, including admin edits from [US-32](#us-32)
 - If the API is unavailable, the last stored rates are used and an error is logged
 
-### US-27 Admin views platform statistics
+### <a id="us-27"></a>US-27 Admin views platform statistics
 **As an** admin, **I want to** see platform statistics, **so that** I understand how Subly is used.
 
 **Acceptance criteria**
@@ -406,31 +406,31 @@ A user story is **done** when:
 - Shows the average monthly spend per user (counting each user's own share of shared plans)
 - Shows the total number of users and active subscriptions
 
-### US-35 Reset a forgotten password
+### <a id="us-35"></a>US-35 Reset a forgotten password
 **As a** registered user who forgot my password, **I want to** reset it by email, **so that** I can get back into my account.
 
 **Acceptance criteria**
 - The login page has a "Forgot password?" link where I enter my email
 - If the email belongs to an account, a reset link is sent to it; the page shows the same message either way (it doesn't reveal whether the email exists)
 - The reset link works only once and expires after 1 hour
-- The new password follows the US-01 rules
+- The new password follows the [US-01](#us-01) rules
 
-### US-28 Email reminders before renewals
+### <a id="us-28"></a>US-28 Email reminders before renewals
 **As a** user, **I want to** get an email before a renewal, **so that** I'm reminded even when I don't open Subly.
 
 **Acceptance criteria**
 - An email is sent 3 days before each renewal
 - A user can turn email reminders on or off in their profile settings
 - Each renewal sends at most one reminder email
-- Cancelled subscriptions (US-19) get no reminder emails
+- Cancelled subscriptions ([US-19](#us-19)) get no reminder emails
 
-### US-36 Delete my account
+### <a id="us-36"></a>US-36 Delete my account
 **As a** user, **I want to** delete my account, **so that** my data is removed when I stop using Subly.
 
 **Acceptance criteria**
 - In profile settings I can delete my account after confirming with my password
 - All my subscriptions, payment history and invitations are deleted
-- Shared subscriptions I own are deleted for all members; for plans I'm a member of, the split is recalculated (as in US-30)
+- Shared subscriptions I own are deleted for all members; for plans I'm a member of, the split is recalculated (as in [US-30](#us-30))
 - After deleting, I'm logged out and can no longer log in
 
 ---
