@@ -513,5 +513,4 @@ A user story is **done** when:
 
 - Automatic detection of subscriptions from bank data
 - Mobile app
-- Groups / lobbies for sharing (sharing is per subscription)
 - Real payments between users (Subly only tracks who pays how much)
