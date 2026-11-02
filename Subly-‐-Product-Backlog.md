@@ -53,21 +53,22 @@ A user story is **done** when:
 | 19   | [US-13](#us-13) | Warn before a free trial becomes paid        | Reminders         | Should   | ?   |
 | 20   | [US-33](#us-33) | Profile settings page                        | Accounts          | Should   | ?   |
 | 21   | [US-34](#us-34) | Change my password                           | Accounts          | Should   | ?   |
-| 22   | [US-18](#us-18) | Convert prices with fixed exchange rates     | Currency          | Should   | ?   |
-| 23   | [US-17](#us-17) | Choose my display currency                   | Currency          | Should   | ?   |
-| 24   | [US-32](#us-32) | Admin updates exchange rates                 | Currency          | Should   | ?   |
-| 25   | [US-30](#us-30) | Leave a shared plan                          | Shared plans      | Should   | ?   |
-| 26   | [US-31](#us-31) | Owner removes a member from a shared plan    | Shared plans      | Should   | ?   |
-| 27   | [US-19](#us-19) | Cancel a subscription and keep it in history | History & savings | Should   | ?   |
-| 28   | [US-20](#us-20) | See how much I saved since cancelling        | History & savings | Should   | ?   |
-| 29   | [US-29](#us-29) | Set a custom split for a shared subscription | Shared plans      | Could    | ?   |
-| 30   | [US-24](#us-24) | Record payment history on each renewal       | History & savings | Could    | ?   |
-| 31   | [US-25](#us-25) | See my spending over time                    | History & savings | Could    | ?   |
-| 32   | [US-26](#us-26) | Keep exchange rates up to date automatically | Currency          | Could    | ?   |
-| 33   | [US-27](#us-27) | Admin views platform statistics              | Admin             | Could    | ?   |
-| 34   | [US-35](#us-35) | Reset a forgotten password                   | Accounts          | Could    | ?   |
-| 35   | [US-28](#us-28) | Email reminders before renewals              | Reminders         | Could    | ?   |
-| 36   | [US-36](#us-36) | Delete my account                            | Accounts          | Could    | ?   |
+| 22   | [US-17](#us-17) | Choose my currency                           | Currency          | Should   | ?   |
+| 23   | [US-37](#us-37) | See individual and shared summaries          | Dashboard         | Should   | ?   |
+| 24   | [US-30](#us-30) | Leave a shared plan                          | Shared plans      | Should   | ?   |
+| 25   | [US-31](#us-31) | Owner removes a member from a shared plan    | Shared plans      | Should   | ?   |
+| 26   | [US-19](#us-19) | Cancel a subscription and keep it in history | History & savings | Should   | ?   |
+| 27   | [US-20](#us-20) | See how much I saved since cancelling        | History & savings | Should   | ?   |
+| 28   | [US-29](#us-29) | Set a custom split for a shared subscription | Shared plans      | Could    | ?   |
+| 29   | [US-24](#us-24) | Record payment history on each renewal       | History & savings | Could    | ?   |
+| 30   | [US-25](#us-25) | See my spending over time                    | History & savings | Could    | ?   |
+| 31   | [US-26](#us-26) | See one combined summary in my currency      | Currency          | Could    | ?   |
+| 32   | [US-18](#us-18) | Fixed exchange rates as a fallback           | Currency          | Could    | ?   |
+| 33   | [US-32](#us-32) | Admin updates fixed exchange rates           | Currency          | Could    | ?   |
+| 34   | [US-27](#us-27) | Admin views platform statistics              | Admin             | Could    | ?   |
+| 35   | [US-35](#us-35) | Reset a forgotten password                   | Accounts          | Could    | ?   |
+| 36   | [US-28](#us-28) | Email reminders before renewals              | Reminders         | Could    | ?   |
+| 37   | [US-36](#us-36) | Delete my account                            | Accounts          | Could    | ?   |
 
 ---
 
@@ -80,7 +81,7 @@ A user story is **done** when:
 | Dashboard         | Totals, category breakdown and upcoming payments                             |
 | Reminders         | Renewal and free trial warnings                                              |
 | Admin             | Service catalogue, categories and statistics                                 |
-| Currency          | Display currency and price conversion                                        |
+| Currency          | Each user's currency, combined summary and exchange rates                    |
 | Shared plans      | Sharing a subscription and splitting its cost                                |
 | History & savings | Cancelled subscriptions, payment history and savings                         |
 
@@ -127,10 +128,10 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- Fields: service name, category, price, currency, billing cycle (monthly / yearly), next payment date
+- Fields: service name, category, price, billing cycle (monthly / yearly), next payment date
 - All fields above are required
 - Categories are chosen from a predefined list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them ([US-14](#us-14))
-- Until currency conversion ([US-18](#us-18)) is done, only EUR can be selected
+- Prices are in EUR (in my own currency once [US-17](#us-17) is done)
 - Optional: a "Free trial" checkbox; if ticked, the trial ends on the next payment date
 - Price must be greater than 0 and have at most 2 decimal places
 - Next payment date cannot be in the past
@@ -142,7 +143,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- The list shows service name, category, price, currency, billing cycle and next payment date
+- The list shows service name, category, price, billing cycle and next payment date
 - The list shows only my own subscriptions
 - An empty list shows a message with a link to add a subscription
 
@@ -175,7 +176,7 @@ A user story is **done** when:
 
 - Monthly total = monthly subscriptions + (yearly subscriptions divided by 12)
 - Yearly total = (monthly subscriptions times 12) + yearly subscriptions
-- Totals are shown in EUR
+- Totals are shown in EUR (split into an individual and a shared summary once [US-37](#us-37) is done)
 - Totals are calculated at full precision and rounded to 2 decimal places only when shown (e.g. a yearly plan of 100.00 € counts as 8.33 € per month)
 - The monthly total is labelled as an average ("avg. per month"), since yearly plans are spread over 12 months
 - Subscriptions still in a free trial are included at their after-trial price
@@ -229,8 +230,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - An admin can add, edit and delete catalogue services
-- Each service has a name, logo, category, default price with currency, and billing cycle (monthly / yearly)
-- Until currency conversion ([US-18](#us-18)) is done, only EUR can be selected
+- Each service has a name, logo, category, default price in EUR, and billing cycle (monthly / yearly)
 - Service names must be unique
 - Changing a service's default price does not change existing subscriptions
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
@@ -244,7 +244,7 @@ A user story is **done** when:
 
 - The "add subscription" form lets me search and choose a catalogue service
 - Search matches part of the service name, ignoring upper/lower case
-- Choosing a service pre-fills its name, category, price, currency and billing cycle
+- Choosing a service pre-fills its name, category, price and billing cycle
 - The subscription shows the service's logo in my list
 - I can still change the pre-filled price
 - I can still add a custom subscription that is not in the catalogue
@@ -337,38 +337,30 @@ A user story is **done** when:
 - The new password follows the [US-01](#us-01) rules
 - After changing, I can log in only with the new password
 
-### <a id="us-18"></a>US-18 Convert prices with fixed exchange rates
+### <a id="us-17"></a>US-17 Choose my currency
 
-**As a** user, **I want** subscriptions in other currencies to be converted, **so that** my totals are correct.
-
-**Acceptance criteria**
-
-- Subscriptions can now be added in EUR, USD or GBP (replaces the EUR-only rule in [US-04](#us-04) and [US-15](#us-15))
-- Conversion uses fixed exchange rates (not live ones)
-- Totals include subscriptions in any supported currency, converted to EUR
-- The subscription list still shows the original price and currency
-- Converted amounts follow the rounding rule in [US-08](#us-08) (full precision, rounded only when shown)
-
-### <a id="us-17"></a>US-17 Choose my display currency
-
-**As a** user, **I want to** choose the currency my totals are shown in, **so that** I see my spending in the currency I use.
+**As a** user, **I want to** choose the currency I pay in, **so that** my prices are in my own currency.
 
 **Acceptance criteria**
 
-- Every user's display currency is EUR until they change it
-- I can change my display currency in my profile settings
-- I can choose any currency supported by [US-18](#us-18) (EUR, USD, GBP)
-- All totals on the dashboard use my display currency instead of EUR
+- Every user's currency is EUR until they change it
+- I can change my currency in my profile settings ([US-33](#us-33)); supported currencies: EUR, PLN, USD, GBP
+- A new subscription uses my currency at the moment I add it
+- Prices are never converted: changing my currency applies only to subscriptions I add afterwards, and the app tells me this before saving
+- A shared plan uses its owner's currency; members see their share in that currency (e.g. Bob (PLN) sees his share of Alice's plan in EUR)
+- If my currency is not EUR, choosing a catalogue service does not pre-fill the price (extends [US-16](#us-16))
 
-### <a id="us-32"></a>US-32 Admin updates exchange rates
+### <a id="us-37"></a>US-37 See individual and shared summaries
 
-**As an** admin, **I want to** update the fixed exchange rates, **so that** converted totals stay realistic without live rates.
+**As a** user, **I want to** see my own subscriptions and my shared plans as two summaries, **so that** my totals are correct even when shared plans use another currency.
 
 **Acceptance criteria**
 
-- An admin can view and edit the rate to EUR for each supported currency
-- A rate must be greater than 0
-- Users' totals use the new rate straight away
+- The dashboard shows two summaries instead of the single total from [US-08](#us-08), both following its monthly / yearly and rounding rules
+- Individual summary: subscriptions that are not shared with anyone
+- Shared summary: my share of every shared plan, both plans I own and plans I joined ([US-23](#us-23))
+- Amounts in different currencies are never added together; each currency is shown on its own line (e.g. Bob's shared summary: "10.00 € + 30.00 zł")
+- This one-line-per-currency rule applies to every total in the app (category breakdown, savings, spending chart) until [US-26](#us-26) is done
 
 ### <a id="us-30"></a>US-30 Leave a shared plan
 
@@ -451,17 +443,40 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - A chart shows the total paid per month for the last 12 months, based on my payment history ([US-24](#us-24))
-- Amounts are shown in my display currency
+- Amounts in different currencies follow the one-line-per-currency rule in [US-37](#us-37)
 
-### <a id="us-26"></a>US-26 Keep exchange rates up to date automatically
+### <a id="us-26"></a>US-26 See one combined summary in my currency
 
-**As a** user, **I want** exchange rates to be up to date, **so that** my converted totals are accurate.
+**As a** user, **I want** all my costs combined into one summary in my currency, **so that** I see my real total in one number.
 
 **Acceptance criteria**
 
-- Exchange rates update automatically every day
-- New rates replace the current ones, including admin edits from [US-32](#us-32)
-- If the update fails, the last known rates are used
+- The dashboard shows one summary that combines the individual and shared summaries ([US-37](#us-37))
+- Amounts in other currencies are converted to my currency with exchange rates from an external API (e.g. Frankfurter)
+- Exchange rates update automatically once a day; if the update fails, the last known rates are used
+- Converted amounts also show the original (e.g. "≈ 43.50 zł (10.00 €)")
+- Converted amounts follow the rounding rule in [US-08](#us-08) (full precision, rounded only when shown)
+- All other totals (category breakdown, savings, spending chart) are also converted and shown as one number
+
+### <a id="us-18"></a>US-18 Fixed exchange rates as a fallback
+
+**As a** user, **I want** conversion to work even when the external API is not available, **so that** my combined summary is always shown.
+
+**Acceptance criteria**
+
+- Fixed exchange rates for every supported currency are stored in the app
+- The fixed rates are used when the external API ([US-26](#us-26)) has never returned rates
+- Live rates from the API replace the fixed rates as soon as they are available
+
+### <a id="us-32"></a>US-32 Admin updates fixed exchange rates
+
+**As an** admin, **I want to** update the fixed exchange rates, **so that** the fallback conversion stays realistic.
+
+**Acceptance criteria**
+
+- An admin can view and edit the fixed rate to EUR for each supported currency
+- A rate must be greater than 0
+- When fixed rates are in use ([US-18](#us-18)), users' totals use the new rate straight away
 
 ### <a id="us-27"></a>US-27 Admin views platform statistics
 
