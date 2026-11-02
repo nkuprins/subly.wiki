@@ -11,7 +11,7 @@ Priorities use **MoSCoW**:
 - **Could have**: nice extras, only if time allows
 - **Won't have**: agreed to leave out of this project
 
-**Story points (SP)** are estimated by the development team (`?` = not estimated yet).
+**Story points (SP)** are estimated by the development team.
 
 ---
 
