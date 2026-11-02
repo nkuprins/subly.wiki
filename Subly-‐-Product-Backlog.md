@@ -230,9 +230,8 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - An admin can add, edit and delete catalogue services
-- Each service has a name, logo, category, default price in EUR, and billing cycle (monthly / yearly)
+- Each service has a name, logo, category and billing cycle (monthly / yearly); the catalogue has no prices
 - Service names must be unique
-- Changing a service's default price does not change existing subscriptions
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
 - A category that is used by catalogue services cannot be deleted either (extends the rule in [US-14](#us-14))
 
@@ -244,9 +243,9 @@ A user story is **done** when:
 
 - The "add subscription" form lets me search and choose a catalogue service
 - Search matches part of the service name, ignoring upper/lower case
-- Choosing a service pre-fills its name, category, price and billing cycle
+- Choosing a service pre-fills its name, category and billing cycle
 - The subscription shows the service's logo in my list
-- I can still change the pre-filled price
+- I always type the price myself
 - I can still add a custom subscription that is not in the catalogue
 
 ### <a id="us-21"></a>US-21 Invite users to a shared subscription
@@ -348,7 +347,6 @@ A user story is **done** when:
 - A new subscription uses my currency at the moment I add it
 - Prices are never converted: changing my currency applies only to subscriptions I add afterwards, and the app tells me this before saving
 - A shared plan uses its owner's currency; members see their share in that currency (e.g. Bob (PLN) sees his share of Alice's plan in EUR)
-- If my currency is not EUR, choosing a catalogue service does not pre-fill the price (extends [US-16](#us-16))
 
 ### <a id="us-37"></a>US-37 See individual and shared summaries
 
