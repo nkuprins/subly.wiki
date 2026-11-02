@@ -130,6 +130,7 @@ A user story is **done** when:
 
 - Fields: service name, category, price, billing cycle (monthly / yearly), next payment date
 - All fields above are required
+- Different users can have custom services with the same name (e.g. "My gym")
 - Categories are chosen from a predefined list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them ([US-14](#us-14))
 - Prices are in EUR (in my own currency once [US-17](#us-17) is done)
 - Optional: a "Free trial" checkbox; if ticked, the trial ends on the next payment date
@@ -153,7 +154,8 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- All fields from [US-04](#us-04) can be changed
+- Price, billing cycle, next payment date and free trial can always be changed
+- The service name and category can be changed only for my custom services; for catalogue services they come from the catalogue ([US-16](#us-16))
 - The same validation rules as in [US-04](#us-04) apply
 - The dashboard totals update after saving
 - I can only edit my own subscriptions; trying to edit someone else's gives "access denied"
@@ -220,7 +222,7 @@ A user story is **done** when:
 
 - An admin can add, rename and delete categories
 - Category names must be unique
-- A category that is used by subscriptions cannot be deleted (an error message explains why)
+- A category that is used by any service (catalogue or custom) cannot be deleted (an error message explains why)
 - The predefined categories from [US-04](#us-04) can be renamed and deleted like any other
 
 ### <a id="us-15"></a>US-15 Admin manages the service catalogue
@@ -230,10 +232,10 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - An admin can add, edit and delete catalogue services
+- The admin sees and manages only catalogue services, not users' custom services
 - Each service has a name, logo and category; the catalogue has no prices or billing cycles
-- Service names must be unique
+- Catalogue service names must be unique
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
-- A category that is used by catalogue services cannot be deleted either (extends the rule in [US-14](#us-14))
 
 ### <a id="us-16"></a>US-16 Pick a service from the catalogue
 
@@ -243,7 +245,7 @@ A user story is **done** when:
 
 - The "add subscription" form lets me search and choose a catalogue service
 - Search matches part of the service name, ignoring upper/lower case
-- Choosing a service pre-fills its name and category
+- Choosing a service links my subscription to it; the name and category come from the catalogue service
 - The subscription shows the service's logo in my list
 - I always type the price and choose the billing cycle myself
 - I can still add a custom subscription that is not in the catalogue
@@ -516,7 +518,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - In profile settings I can delete my account after confirming with my password
-- All my subscriptions, payment history and invitations are deleted
+- All my subscriptions, custom services, payment history and invitations are deleted
 - Shared subscriptions I own are deleted for all members; for plans I'm a member of, the split is recalculated (as in [US-30](#us-30))
 - After deleting, I'm logged out and can no longer log in
 
