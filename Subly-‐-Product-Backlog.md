@@ -32,23 +32,23 @@ A user story is **done** when:
 
 | Rank | ID              | Issue                                              | Story                                        | Epic              | Priority | SP  |
 | ---- | --------------- | -------------------------------------------------- | -------------------------------------------- | ----------------- | -------- | --- |
-| 1    | [US-01](#us-01) | [#4](https://github.com/nkuprins/subly/issues/4)   | Register an account                          | Accounts          | Must     | ?   |
-| 2    | [US-02](#us-02) | [#5](https://github.com/nkuprins/subly/issues/5)   | Log in and log out                           | Accounts          | Must     | ?   |
-| 3    | [US-03](#us-03) | [#6](https://github.com/nkuprins/subly/issues/6)   | Role-based access (USER / ADMIN)             | Accounts          | Must     | ?   |
-| 4    | [US-04](#us-04) | [#7](https://github.com/nkuprins/subly/issues/7)   | Add a subscription                           | Subscriptions     | Must     | ?   |
-| 5    | [US-05](#us-05) | [#8](https://github.com/nkuprins/subly/issues/8)   | View my subscriptions                        | Subscriptions     | Must     | ?   |
-| 6    | [US-06](#us-06) | [#9](https://github.com/nkuprins/subly/issues/9)   | Edit a subscription                          | Subscriptions     | Must     | ?   |
-| 7    | [US-07](#us-07) | [#10](https://github.com/nkuprins/subly/issues/10) | Delete a subscription                        | Subscriptions     | Must     | ?   |
-| 8    | [US-08](#us-08) | [#11](https://github.com/nkuprins/subly/issues/11) | See my monthly and yearly total              | Dashboard         | Must     | ?   |
-| 9    | [US-10](#us-10) | [#12](https://github.com/nkuprins/subly/issues/12) | See upcoming payments                        | Dashboard         | Must     | ?   |
-| 10   | [US-11](#us-11) | [#13](https://github.com/nkuprins/subly/issues/13) | Always show the correct next payment date    | Subscriptions     | Must     | ?   |
-| 11   | [US-12](#us-12) | [#14](https://github.com/nkuprins/subly/issues/14) | Highlight renewals in the next 7 days        | Reminders         | Must     | ?   |
-| 12   | [US-14](#us-14) | [#15](https://github.com/nkuprins/subly/issues/15) | Admin manages categories                     | Admin             | Must     | ?   |
-| 13   | [US-15](#us-15) | [#16](https://github.com/nkuprins/subly/issues/16) | Admin manages the service catalogue          | Admin             | Must     | ?   |
-| 14   | [US-16](#us-16) | [#17](https://github.com/nkuprins/subly/issues/17) | Pick a service from the catalogue            | Subscriptions     | Must     | ?   |
-| 15   | [US-21](#us-21) | [#18](https://github.com/nkuprins/subly/issues/18) | Invite users to a shared subscription        | Shared plans      | Must     | ?   |
-| 16   | [US-22](#us-22) | [#19](https://github.com/nkuprins/subly/issues/19) | Accept or decline a shared plan invitation   | Shared plans      | Must     | ?   |
-| 17   | [US-23](#us-23) | [#20](https://github.com/nkuprins/subly/issues/20) | See the split of a shared subscription       | Shared plans      | Must     | ?   |
+| 1    | [US-01](#us-01) | [#4](https://github.com/nkuprins/subly/issues/4)   | Register an account                          | Accounts          | Must     | 3   |
+| 2    | [US-02](#us-02) | [#5](https://github.com/nkuprins/subly/issues/5)   | Log in and log out                           | Accounts          | Must     | 3   |
+| 3    | [US-03](#us-03) | [#6](https://github.com/nkuprins/subly/issues/6)   | Role-based access (USER / ADMIN)             | Accounts          | Must     | 2   |
+| 4    | [US-04](#us-04) | [#7](https://github.com/nkuprins/subly/issues/7)   | Add a subscription                           | Subscriptions     | Must     | 5   |
+| 5    | [US-05](#us-05) | [#8](https://github.com/nkuprins/subly/issues/8)   | View my subscriptions                        | Subscriptions     | Must     | 2   |
+| 6    | [US-06](#us-06) | [#9](https://github.com/nkuprins/subly/issues/9)   | Edit a subscription                          | Subscriptions     | Must     | 3   |
+| 7    | [US-07](#us-07) | [#10](https://github.com/nkuprins/subly/issues/10) | Delete a subscription                        | Subscriptions     | Must     | 2   |
+| 8    | [US-08](#us-08) | [#11](https://github.com/nkuprins/subly/issues/11) | See my monthly and yearly total              | Dashboard         | Must     | 2   |
+| 9    | [US-10](#us-10) | [#12](https://github.com/nkuprins/subly/issues/12) | See upcoming payments                        | Dashboard         | Must     | 2   |
+| 10   | [US-11](#us-11) | [#13](https://github.com/nkuprins/subly/issues/13) | Always show the correct next payment date    | Subscriptions     | Must     | 3   |
+| 11   | [US-12](#us-12) | [#14](https://github.com/nkuprins/subly/issues/14) | Highlight renewals in the next 7 days        | Reminders         | Must     | 1   |
+| 12   | [US-14](#us-14) | [#15](https://github.com/nkuprins/subly/issues/15) | Admin manages categories                     | Admin             | Must     | 3   |
+| 13   | [US-15](#us-15) | [#16](https://github.com/nkuprins/subly/issues/16) | Admin manages the service catalogue          | Admin             | Must     | 5   |
+| 14   | [US-16](#us-16) | [#17](https://github.com/nkuprins/subly/issues/17) | Pick a service from the catalogue            | Subscriptions     | Must     | 3   |
+| 15   | [US-21](#us-21) | [#18](https://github.com/nkuprins/subly/issues/18) | Invite users to a shared subscription        | Shared plans      | Must     | 5   |
+| 16   | [US-22](#us-22) | [#19](https://github.com/nkuprins/subly/issues/19) | Accept or decline a shared plan invitation   | Shared plans      | Must     | 3   |
+| 17   | [US-23](#us-23) | [#20](https://github.com/nkuprins/subly/issues/20) | See the split of a shared subscription       | Shared plans      | Must     | 5   |
 | 18   | [US-09](#us-09) |                                                    | See cost breakdown by category               | Dashboard         | Should   | ?   |
 | 19   | [US-13](#us-13) |                                                    | Warn before a free trial becomes paid        | Reminders         | Should   | ?   |
 | 20   | [US-33](#us-33) |                                                    | Profile settings page                        | Accounts          | Should   | ?   |
