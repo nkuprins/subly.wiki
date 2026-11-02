@@ -35,9 +35,9 @@ A user story is **done** when:
 | 1    | [US-01](#us-01) | [#4](https://github.com/nkuprins/subly/issues/4)   | Register an account                          | Accounts          | Must     | 3   |
 | 2    | [US-02](#us-02) | [#5](https://github.com/nkuprins/subly/issues/5)   | Log in and log out                           | Accounts          | Must     | 3   |
 | 3    | [US-03](#us-03) | [#6](https://github.com/nkuprins/subly/issues/6)   | Role-based access (USER / ADMIN)             | Accounts          | Must     | 2   |
-| 4    | [US-04](#us-04) | [#7](https://github.com/nkuprins/subly/issues/7)   | Add a subscription                           | Subscriptions     | Must     | 5   |
+| 4    | [US-04](#us-04) | [#7](https://github.com/nkuprins/subly/issues/7)   | Add a subscription                           | Subscriptions     | Must     | 4   |
 | 5    | [US-05](#us-05) | [#8](https://github.com/nkuprins/subly/issues/8)   | View my subscriptions                        | Subscriptions     | Must     | 2   |
-| 6    | [US-06](#us-06) | [#9](https://github.com/nkuprins/subly/issues/9)   | Edit a subscription                          | Subscriptions     | Must     | 3   |
+| 6    | [US-06](#us-06) | [#9](https://github.com/nkuprins/subly/issues/9)   | Edit a subscription                          | Subscriptions     | Must     | 4   |
 | 7    | [US-07](#us-07) | [#10](https://github.com/nkuprins/subly/issues/10) | Delete a subscription                        | Subscriptions     | Must     | 2   |
 | 8    | [US-08](#us-08) | [#11](https://github.com/nkuprins/subly/issues/11) | See my monthly and yearly total              | Dashboard         | Must     | 2   |
 | 9    | [US-10](#us-10) | [#12](https://github.com/nkuprins/subly/issues/12) | See upcoming payments                        | Dashboard         | Must     | 2   |
