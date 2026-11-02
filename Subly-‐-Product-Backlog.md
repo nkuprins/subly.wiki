@@ -30,45 +30,45 @@ A user story is **done** when:
 
 ## Backlog overview
 
-| Rank | ID              | Story                                        | Epic              | Priority | SP  |
-| ---- | --------------- | -------------------------------------------- | ----------------- | -------- | --- |
-| 1    | [US-01](#us-01) | Register an account                          | Accounts          | Must     | ?   |
-| 2    | [US-02](#us-02) | Log in and log out                           | Accounts          | Must     | ?   |
-| 3    | [US-03](#us-03) | Role-based access (USER / ADMIN)             | Accounts          | Must     | ?   |
-| 4    | [US-04](#us-04) | Add a subscription                           | Subscriptions     | Must     | ?   |
-| 5    | [US-05](#us-05) | View my subscriptions                        | Subscriptions     | Must     | ?   |
-| 6    | [US-06](#us-06) | Edit a subscription                          | Subscriptions     | Must     | ?   |
-| 7    | [US-07](#us-07) | Delete a subscription                        | Subscriptions     | Must     | ?   |
-| 8    | [US-08](#us-08) | See my monthly and yearly total              | Dashboard         | Must     | ?   |
-| 9    | [US-10](#us-10) | See upcoming payments                        | Dashboard         | Must     | ?   |
-| 10   | [US-11](#us-11) | Always show the correct next payment date    | Subscriptions     | Must     | ?   |
-| 11   | [US-12](#us-12) | Highlight renewals in the next 7 days        | Reminders         | Must     | ?   |
-| 12   | [US-14](#us-14) | Admin manages categories                     | Admin             | Must     | ?   |
-| 13   | [US-15](#us-15) | Admin manages the service catalogue          | Admin             | Must     | ?   |
-| 14   | [US-16](#us-16) | Pick a service from the catalogue            | Subscriptions     | Must     | ?   |
-| 15   | [US-21](#us-21) | Invite users to a shared subscription        | Shared plans      | Must     | ?   |
-| 16   | [US-22](#us-22) | Accept or decline a shared plan invitation   | Shared plans      | Must     | ?   |
-| 17   | [US-23](#us-23) | See the split of a shared subscription       | Shared plans      | Must     | ?   |
-| 18   | [US-09](#us-09) | See cost breakdown by category               | Dashboard         | Should   | ?   |
-| 19   | [US-13](#us-13) | Warn before a free trial becomes paid        | Reminders         | Should   | ?   |
-| 20   | [US-33](#us-33) | Profile settings page                        | Accounts          | Should   | ?   |
-| 21   | [US-34](#us-34) | Change my password                           | Accounts          | Should   | ?   |
-| 22   | [US-17](#us-17) | Choose my currency                           | Currency          | Should   | ?   |
-| 23   | [US-37](#us-37) | See individual and shared summaries          | Dashboard         | Should   | ?   |
-| 24   | [US-30](#us-30) | Leave a shared plan                          | Shared plans      | Should   | ?   |
-| 25   | [US-31](#us-31) | Owner removes a member from a shared plan    | Shared plans      | Should   | ?   |
-| 26   | [US-19](#us-19) | Cancel a subscription and keep it in history | History & savings | Should   | ?   |
-| 27   | [US-20](#us-20) | See how much I saved since cancelling        | History & savings | Should   | ?   |
-| 28   | [US-29](#us-29) | Set a custom split for a shared subscription | Shared plans      | Could    | ?   |
-| 29   | [US-24](#us-24) | Record payment history on each renewal       | History & savings | Could    | ?   |
-| 30   | [US-25](#us-25) | See my spending over time                    | History & savings | Could    | ?   |
-| 31   | [US-26](#us-26) | See one combined summary in my currency      | Currency          | Could    | ?   |
-| 32   | [US-18](#us-18) | Fixed exchange rates as a fallback           | Currency          | Could    | ?   |
-| 33   | [US-32](#us-32) | Admin updates fixed exchange rates           | Currency          | Could    | ?   |
-| 34   | [US-27](#us-27) | Admin views platform statistics              | Admin             | Could    | ?   |
-| 35   | [US-35](#us-35) | Reset a forgotten password                   | Accounts          | Could    | ?   |
-| 36   | [US-28](#us-28) | Email reminders before renewals              | Reminders         | Could    | ?   |
-| 37   | [US-36](#us-36) | Delete my account                            | Accounts          | Could    | ?   |
+| Rank | ID              | Issue                                              | Story                                        | Epic              | Priority | SP  |
+| ---- | --------------- | -------------------------------------------------- | -------------------------------------------- | ----------------- | -------- | --- |
+| 1    | [US-01](#us-01) | [#4](https://github.com/nkuprins/subly/issues/4)   | Register an account                          | Accounts          | Must     | ?   |
+| 2    | [US-02](#us-02) | [#5](https://github.com/nkuprins/subly/issues/5)   | Log in and log out                           | Accounts          | Must     | ?   |
+| 3    | [US-03](#us-03) | [#6](https://github.com/nkuprins/subly/issues/6)   | Role-based access (USER / ADMIN)             | Accounts          | Must     | ?   |
+| 4    | [US-04](#us-04) | [#7](https://github.com/nkuprins/subly/issues/7)   | Add a subscription                           | Subscriptions     | Must     | ?   |
+| 5    | [US-05](#us-05) | [#8](https://github.com/nkuprins/subly/issues/8)   | View my subscriptions                        | Subscriptions     | Must     | ?   |
+| 6    | [US-06](#us-06) | [#9](https://github.com/nkuprins/subly/issues/9)   | Edit a subscription                          | Subscriptions     | Must     | ?   |
+| 7    | [US-07](#us-07) | [#10](https://github.com/nkuprins/subly/issues/10) | Delete a subscription                        | Subscriptions     | Must     | ?   |
+| 8    | [US-08](#us-08) | [#11](https://github.com/nkuprins/subly/issues/11) | See my monthly and yearly total              | Dashboard         | Must     | ?   |
+| 9    | [US-10](#us-10) | [#12](https://github.com/nkuprins/subly/issues/12) | See upcoming payments                        | Dashboard         | Must     | ?   |
+| 10   | [US-11](#us-11) | [#13](https://github.com/nkuprins/subly/issues/13) | Always show the correct next payment date    | Subscriptions     | Must     | ?   |
+| 11   | [US-12](#us-12) | [#14](https://github.com/nkuprins/subly/issues/14) | Highlight renewals in the next 7 days        | Reminders         | Must     | ?   |
+| 12   | [US-14](#us-14) | [#15](https://github.com/nkuprins/subly/issues/15) | Admin manages categories                     | Admin             | Must     | ?   |
+| 13   | [US-15](#us-15) | [#16](https://github.com/nkuprins/subly/issues/16) | Admin manages the service catalogue          | Admin             | Must     | ?   |
+| 14   | [US-16](#us-16) | [#17](https://github.com/nkuprins/subly/issues/17) | Pick a service from the catalogue            | Subscriptions     | Must     | ?   |
+| 15   | [US-21](#us-21) | [#18](https://github.com/nkuprins/subly/issues/18) | Invite users to a shared subscription        | Shared plans      | Must     | ?   |
+| 16   | [US-22](#us-22) | [#19](https://github.com/nkuprins/subly/issues/19) | Accept or decline a shared plan invitation   | Shared plans      | Must     | ?   |
+| 17   | [US-23](#us-23) | [#20](https://github.com/nkuprins/subly/issues/20) | See the split of a shared subscription       | Shared plans      | Must     | ?   |
+| 18   | [US-09](#us-09) |                                                    | See cost breakdown by category               | Dashboard         | Should   | ?   |
+| 19   | [US-13](#us-13) |                                                    | Warn before a free trial becomes paid        | Reminders         | Should   | ?   |
+| 20   | [US-33](#us-33) |                                                    | Profile settings page                        | Accounts          | Should   | ?   |
+| 21   | [US-34](#us-34) |                                                    | Change my password                           | Accounts          | Should   | ?   |
+| 22   | [US-17](#us-17) |                                                    | Choose my currency                           | Currency          | Should   | ?   |
+| 23   | [US-37](#us-37) |                                                    | See individual and shared summaries          | Dashboard         | Should   | ?   |
+| 24   | [US-30](#us-30) |                                                    | Leave a shared plan                          | Shared plans      | Should   | ?   |
+| 25   | [US-31](#us-31) |                                                    | Owner removes a member from a shared plan    | Shared plans      | Should   | ?   |
+| 26   | [US-19](#us-19) |                                                    | Cancel a subscription and keep it in history | History & savings | Should   | ?   |
+| 27   | [US-20](#us-20) |                                                    | See how much I saved since cancelling        | History & savings | Should   | ?   |
+| 28   | [US-29](#us-29) |                                                    | Set a custom split for a shared subscription | Shared plans      | Could    | ?   |
+| 29   | [US-24](#us-24) |                                                    | Record payment history on each renewal       | History & savings | Could    | ?   |
+| 30   | [US-25](#us-25) |                                                    | See my spending over time                    | History & savings | Could    | ?   |
+| 31   | [US-26](#us-26) |                                                    | See one combined summary in my currency      | Currency          | Could    | ?   |
+| 32   | [US-18](#us-18) |                                                    | Fixed exchange rates as a fallback           | Currency          | Could    | ?   |
+| 33   | [US-32](#us-32) |                                                    | Admin updates fixed exchange rates           | Currency          | Could    | ?   |
+| 34   | [US-27](#us-27) |                                                    | Admin views platform statistics              | Admin             | Could    | ?   |
+| 35   | [US-35](#us-35) |                                                    | Reset a forgotten password                   | Accounts          | Could    | ?   |
+| 36   | [US-28](#us-28) |                                                    | Email reminders before renewals              | Reminders         | Could    | ?   |
+| 37   | [US-36](#us-36) |                                                    | Delete my account                            | Accounts          | Could    | ?   |
 
 ---
 
@@ -529,3 +529,4 @@ A user story is **done** when:
 - Automatic detection of subscriptions from bank data
 - Mobile app
 - Real payments between users (Subly only tracks who pays how much)
+
