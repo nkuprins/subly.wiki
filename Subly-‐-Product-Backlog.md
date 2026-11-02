@@ -230,7 +230,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - An admin can add, edit and delete catalogue services
-- Each service has a name, logo, category and billing cycle (monthly / yearly); the catalogue has no prices
+- Each service has a name, logo and category; the catalogue has no prices or billing cycles
 - Service names must be unique
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
 - A category that is used by catalogue services cannot be deleted either (extends the rule in [US-14](#us-14))
@@ -243,9 +243,9 @@ A user story is **done** when:
 
 - The "add subscription" form lets me search and choose a catalogue service
 - Search matches part of the service name, ignoring upper/lower case
-- Choosing a service pre-fills its name, category and billing cycle
+- Choosing a service pre-fills its name and category
 - The subscription shows the service's logo in my list
-- I always type the price myself
+- I always type the price and choose the billing cycle myself
 - I can still add a custom subscription that is not in the catalogue
 
 ### <a id="us-21"></a>US-21 Invite users to a shared subscription
