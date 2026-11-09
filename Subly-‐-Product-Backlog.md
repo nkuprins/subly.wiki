@@ -1,5 +1,5 @@
 **Product Owner:** Nikita Kuprins
-**Last updated:** 2026-10-30
+**Last updated:** 09.11.2026
 
 **Product Goal:** Help people who pay for several recurring subscriptions see what they really spend, avoid surprise renewals and fairly split the plans they share, all in one place.
 
@@ -11,7 +11,7 @@ Priorities use **MoSCoW**:
 - **Could have**: nice extras, only if time allows
 - **Won't have**: agreed to leave out of this project
 
-**Story points (SP)** are estimated by the development team.
+**Story points (SP)** are estimated by the development team (`?` = not estimated yet).
 
 ---
 
@@ -35,9 +35,9 @@ A user story is **done** when:
 | 1    | [US-01](#us-01) | [#4](https://github.com/nkuprins/subly/issues/4)   | Register an account                          | Accounts          | Must     | 3   |
 | 2    | [US-02](#us-02) | [#5](https://github.com/nkuprins/subly/issues/5)   | Log in and log out                           | Accounts          | Must     | 3   |
 | 3    | [US-03](#us-03) | [#6](https://github.com/nkuprins/subly/issues/6)   | Role-based access (USER / ADMIN)             | Accounts          | Must     | 2   |
-| 4    | [US-04](#us-04) | [#7](https://github.com/nkuprins/subly/issues/7)   | Add a subscription                           | Subscriptions     | Must     | 4   |
+| 4    | [US-04](#us-04) | [#7](https://github.com/nkuprins/subly/issues/7)   | Add a subscription                           | Subscriptions     | Must     | 5   |
 | 5    | [US-05](#us-05) | [#8](https://github.com/nkuprins/subly/issues/8)   | View my subscriptions                        | Subscriptions     | Must     | 2   |
-| 6    | [US-06](#us-06) | [#9](https://github.com/nkuprins/subly/issues/9)   | Edit a subscription                          | Subscriptions     | Must     | 4   |
+| 6    | [US-06](#us-06) | [#9](https://github.com/nkuprins/subly/issues/9)   | Edit a subscription                          | Subscriptions     | Must     | 3   |
 | 7    | [US-07](#us-07) | [#10](https://github.com/nkuprins/subly/issues/10) | Delete a subscription                        | Subscriptions     | Must     | 2   |
 | 8    | [US-08](#us-08) | [#11](https://github.com/nkuprins/subly/issues/11) | See my monthly and yearly total              | Dashboard         | Must     | 2   |
 | 9    | [US-10](#us-10) | [#12](https://github.com/nkuprins/subly/issues/12) | See upcoming payments                        | Dashboard         | Must     | 2   |
@@ -76,7 +76,7 @@ A user story is **done** when:
 
 | Epic              | Description                                                                  |
 | ----------------- | ---------------------------------------------------------------------------- |
-| Accounts          | Registration, login, roles and profile settings                              |
+| Accounts          | Registration, login, roles, profile and time zone settings                   |
 | Subscriptions     | Adding and managing a user's subscriptions and keeping payment dates current |
 | Dashboard         | Totals, category breakdown and upcoming payments                             |
 | Reminders         | Renewal and free trial warnings                                              |
@@ -95,10 +95,11 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- Registration requires a username, an email and a password
+- Registration requires a username, a name, an email and a password
+- The password is entered twice, and both entries must match
 - Email and username must be unique; a duplicate shows an error message
 - Password must be 15 to 64 characters long
-- New accounts get the USER role
+- New accounts get the USER role and the time zone Europe/Riga
 
 ### <a id="us-02"></a>US-02 Log in and log out
 
@@ -106,8 +107,8 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- A user can log in with email (or username) and password
-- Wrong credentials show an error message without saying which field was wrong
+- A user can log in with username and password
+- Wrong credentials show an error message without saying which one was wrong
 - After login the user is taken to their dashboard
 - A visitor who is not logged in (or has logged out) is sent to the login page when opening any protected page
 
@@ -135,7 +136,7 @@ A user story is **done** when:
 - Prices are in EUR (in my own currency once [US-17](#us-17) is done)
 - Optional: a "Free trial" checkbox; if ticked, the trial ends on the next payment date
 - Price must be greater than 0 and have at most 2 decimal places
-- Next payment date cannot be in the past
+- Next payment date cannot be before today in my time zone
 - After saving, the subscription appears in my list
 
 ### <a id="us-05"></a>US-05 View my subscriptions
@@ -203,6 +204,7 @@ A user story is **done** when:
 - It follows the payment date I entered ([US-04](#us-04)): the same day every month (monthly) or the same date every year (yearly)
 - The original day of the month is kept: 31 Jan, then 28/29 Feb, then 31 Mar, then 30 Apr
 - A yearly plan on 29 Feb moves to 28 Feb in non-leap years
+- "Today" is the date in my time zone ([US-33](#us-33)): the next payment date moves on the day it passes in my time zone
 
 ### <a id="us-12"></a>US-12 Highlight renewals in the next 7 days
 
@@ -272,7 +274,7 @@ A user story is **done** when:
 - An invited user can accept or decline a pending invitation
 - After accepting, the shared subscription appears in my list
 - After declining, the invitation disappears for me
-- The owner sees each invitation's new status (accepted / declined)
+- After I accept or decline, the invitation leaves the owner's pending list; an accepted user shows in the plan's members
 - Members cannot edit or delete the shared subscription; only the owner can
 - If the owner deletes the subscription, it disappears for all members
 
@@ -323,8 +325,11 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - A logged-in user can open "Profile settings" from the navigation
-- The page shows my username and email
-- I can change my email; it must stay unique (a duplicate shows an error message)
+- The page shows my username, name, email and time zone
+- I can change my username, name, email and time zone
+- Username and email must stay unique (a duplicate shows an error message)
+- The time zone is chosen from a list
+- After saving, I am logged out and log in again with my new details
 - Only I can see and change my own profile
 
 ### <a id="us-34"></a>US-34 Change my password
@@ -335,8 +340,8 @@ A user story is **done** when:
 
 - In profile settings I can change my password by entering my current password and a new one
 - A wrong current password shows an error message
-- The new password follows the [US-01](#us-01) rules
-- After changing, I can log in only with the new password
+- The new password follows the [US-01](#us-01) rules and must differ from the current one
+- After changing, I am logged out and can log in only with the new password
 
 ### <a id="us-17"></a>US-17 Choose my currency
 
@@ -397,6 +402,7 @@ A user story is **done** when:
 - After cancelling, no more payments are expected: it is no longer included in totals, the category breakdown, upcoming payments, renewal highlights or trial warnings
 - It stays in my list as "Cancelled, ends on [date]" until the end of the period I already paid for (its next payment date), then moves to a separate "History" list that shows the date it ended
 - Only the owner can cancel a shared subscription; it is then no longer counted for members either
+- The owner can reactivate a cancelled subscription: it counts in totals again, and its next payment date is recalculated from the original payment date ([US-11](#us-11))
 
 ### <a id="us-20"></a>US-20 See how much I saved since cancelling
 
