@@ -1,12 +1,12 @@
 **Product Owner:** Nikita Kuprins
-**Last updated:** 09.11.2026
+**Last updated:** 10.11.2026
 
 **Product Goal:** Help people who pay for several recurring subscriptions see what they really spend, avoid surprise renewals and fairly split the plans they share, all in one place.
 
 The backlog is ordered by business value: the most important stories are at the top.
 Priorities use **MoSCoW**:
 
-- **Must have**: without it Subly doesn't work; we commit to delivering all of these
+- **Must have**: without it Subly doesn't work. We commit to delivering all of these
 - **Should have**: important
 - **Could have**: nice extras, only if time allows
 - **Won't have**: agreed to leave out of this project
@@ -53,22 +53,20 @@ A user story is **done** when:
 | 19   | [US-13](#us-13) | [#106](https://github.com/nkuprins/subly/issues/106) | Warn before a free trial becomes paid        | Reminders         | Should   | ?  |
 | 20   | [US-33](#us-33) | [#109](https://github.com/nkuprins/subly/issues/109) | Profile settings page                        | Accounts          | Should   | ?  |
 | 21   | [US-34](#us-34) | [#112](https://github.com/nkuprins/subly/issues/112) | Change my password                           | Accounts          | Should   | ?  |
-| 22   | [US-17](#us-17) | [#115](https://github.com/nkuprins/subly/issues/115) | Choose my currency                           | Currency          | Should   | ?  |
-| 23   | [US-37](#us-37) | [#118](https://github.com/nkuprins/subly/issues/118) | See individual and shared summaries          | Dashboard         | Should   | ?  |
-| 24   | [US-30](#us-30) | [#121](https://github.com/nkuprins/subly/issues/121) | Leave a shared plan                          | Shared plans      | Should   | ?  |
-| 25   | [US-31](#us-31) | [#124](https://github.com/nkuprins/subly/issues/124) | Owner removes a member from a shared plan    | Shared plans      | Should   | ?  |
-| 26   | [US-19](#us-19) | [#127](https://github.com/nkuprins/subly/issues/127) | Cancel a subscription and keep it in history | History & savings | Should   | ?  |
-| 27   | [US-20](#us-20) | [#130](https://github.com/nkuprins/subly/issues/130) | See how much I saved since cancelling        | History & savings | Should   | ?  |
-| 28   | [US-29](#us-29) | [#133](https://github.com/nkuprins/subly/issues/133) | Set a custom split for a shared subscription | Shared plans      | Could    | ?  |
-| 29   | [US-24](#us-24) | [#136](https://github.com/nkuprins/subly/issues/136) | Record payment history on each renewal       | History & savings | Could    | ?  |
-| 30   | [US-25](#us-25) | [#139](https://github.com/nkuprins/subly/issues/139) | See my spending over time                    | History & savings | Could    | ?  |
-| 31   | [US-26](#us-26) | [#142](https://github.com/nkuprins/subly/issues/142) | See one combined summary in my currency      | Currency          | Could    | ?  |
-| 32   | [US-18](#us-18) | [#145](https://github.com/nkuprins/subly/issues/145) | Fixed exchange rates as a fallback           | Currency          | Could    | ?  |
-| 33   | [US-32](#us-32) | [#146](https://github.com/nkuprins/subly/issues/146) | Admin updates fixed exchange rates           | Currency          | Could    | ?  |
-| 34   | [US-27](#us-27) | [#149](https://github.com/nkuprins/subly/issues/149) | Admin views platform statistics              | Admin             | Could    | ?  |
-| 35   | [US-35](#us-35) | [#152](https://github.com/nkuprins/subly/issues/152) | Reset a forgotten password                   | Accounts          | Could    | ?  |
-| 36   | [US-28](#us-28) | [#155](https://github.com/nkuprins/subly/issues/155) | Email reminders before renewals              | Reminders         | Could    | ?  |
-| 37   | [US-36](#us-36) | [#158](https://github.com/nkuprins/subly/issues/158) | Delete my account                            | Accounts          | Could    | ?  |
+| 22   | [US-30](#us-30) | [#121](https://github.com/nkuprins/subly/issues/121) | Leave a shared plan                          | Shared plans      | Should   | ?  |
+| 23   | [US-31](#us-31) | [#124](https://github.com/nkuprins/subly/issues/124) | Owner removes a member from a shared plan    | Shared plans      | Should   | ?  |
+| 24   | [US-19](#us-19) | [#127](https://github.com/nkuprins/subly/issues/127) | Cancel a subscription and keep it in history | History & savings | Should   | ?  |
+| 25   | [US-20](#us-20) | [#130](https://github.com/nkuprins/subly/issues/130) | See how much I saved since cancelling        | History & savings | Should   | ?  |
+| 26   | [US-29](#us-29) | [#133](https://github.com/nkuprins/subly/issues/133) | Set a custom split for a shared subscription | Shared plans      | Could    | ?  |
+| 27   | [US-24](#us-24) | [#136](https://github.com/nkuprins/subly/issues/136) | Record payment history on each renewal       | History & savings | Could    | ?  |
+| 28   | [US-25](#us-25) | [#139](https://github.com/nkuprins/subly/issues/139) | See my spending over time                    | History & savings | Could    | ?  |
+| 29   | [US-26](#us-26) | [#142](https://github.com/nkuprins/subly/issues/142) | See one combined summary in my currency      | Currency          | Could    | ?  |
+| 30   | [US-18](#us-18) | [#145](https://github.com/nkuprins/subly/issues/145) | Fixed exchange rates as a fallback           | Currency          | Could    | ?  |
+| 31   | [US-32](#us-32) | [#146](https://github.com/nkuprins/subly/issues/146) | Admin updates fixed exchange rates           | Currency          | Could    | ?  |
+| 32   | [US-27](#us-27) | [#149](https://github.com/nkuprins/subly/issues/149) | Admin views platform statistics              | Admin             | Could    | ?  |
+| 33   | [US-35](#us-35) | [#152](https://github.com/nkuprins/subly/issues/152) | Reset a forgotten password                   | Accounts          | Could    | ?  |
+| 34   | [US-28](#us-28) | [#155](https://github.com/nkuprins/subly/issues/155) | Email reminders before renewals              | Reminders         | Could    | ?  |
+| 35   | [US-36](#us-36) | [#158](https://github.com/nkuprins/subly/issues/158) | Delete my account                            | Accounts          | Could    | ?  |
 
 ---
 
@@ -81,7 +79,7 @@ A user story is **done** when:
 | Dashboard         | Totals, category breakdown and upcoming payments                             |
 | Reminders         | Renewal and free trial warnings                                              |
 | Admin             | Service catalogue, categories and statistics                                 |
-| Currency          | Each user's currency, combined summary and exchange rates                    |
+| Currency          | Dashboard currency selector, combined summary and exchange rates             |
 | Shared plans      | Sharing a subscription and splitting its cost                                |
 | History & savings | Cancelled subscriptions, payment history and savings                         |
 
@@ -97,7 +95,7 @@ A user story is **done** when:
 
 - Registration requires a username, a name, an email and a password
 - The password is entered twice, and both entries must match
-- Email and username must be unique; a duplicate shows an error message
+- Email and username must be unique. A duplicate shows an error message
 - Password must be 15 to 64 characters long
 - New accounts get the USER role and the time zone Europe/Riga
 
@@ -132,10 +130,12 @@ A user story is **done** when:
 - Fields: service name, category, price, billing cycle (monthly / yearly), next payment date
 - All fields above are required
 - Different users can have custom services with the same name (e.g. "My gym")
-- Categories are chosen from a predefined list (e.g. Streaming, Music, Software, Gym, News, Other) until admins manage them ([US-14](#us-14))
-- Prices are in EUR (in my own currency once [US-17](#us-17) is done)
-- Optional: a "Free trial" checkbox; if ticked, the trial ends on the next payment date
+- Categories are chosen from a predefined list (e.g. Streaming, Music, Software, Gym, News, Other. The exact list can differ a little) until admins manage them ([US-14](#us-14))
+- Prices are in EUR
+- Optional: a "Free trial" checkbox. If ticked, the trial ends on the next payment date
+- Optional: "Max participants" (default 1). 2 or more makes the subscription shared ([US-21](#us-21)). It cannot be changed after saving
 - Price must be greater than 0 and have at most 2 decimal places
+- Price must be at least 0.01 per participant (e.g. at least 0.05 for 5 participants)
 - Next payment date cannot be before today in my time zone
 - After saving, the subscription appears in my list
 
@@ -145,7 +145,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- The list shows service name, category, price, billing cycle and next payment date
+- The list shows service name, price, my share ([US-23](#us-23)), currency, billing cycle and next payment date
 - The list shows only my own subscriptions
 - An empty list shows a message with a link to add a subscription
 
@@ -156,10 +156,10 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - Price, billing cycle, next payment date and free trial can always be changed
-- The service name and category can be changed only for my custom services; for catalogue services they come from the catalogue ([US-16](#us-16))
+- The service (name and category) cannot be changed after the subscription is added
 - The same validation rules as in [US-04](#us-04) apply
 - The dashboard totals update after saving
-- I can only edit my own subscriptions; trying to edit someone else's gives "access denied"
+- I can only edit my own subscriptions. Trying to edit someone else's gives "access denied"
 
 ### <a id="us-07"></a>US-07 Delete a subscription
 
@@ -169,7 +169,7 @@ A user story is **done** when:
 
 - The app asks for confirmation before deleting
 - A deleted subscription disappears from the list and the dashboard totals
-- I can only delete my own subscriptions; trying to delete someone else's gives "access denied"
+- I can only delete my own subscriptions. Trying to delete someone else's gives "access denied"
 
 ### <a id="us-08"></a>US-08 See my monthly and yearly total
 
@@ -179,9 +179,9 @@ A user story is **done** when:
 
 - Monthly total = monthly subscriptions + (yearly subscriptions divided by 12)
 - Yearly total = (monthly subscriptions times 12) + yearly subscriptions
-- Totals are shown in EUR (split into an individual and a shared summary once [US-37](#us-37) is done)
+- Totals are shown in EUR by default. The dashboard has a currency selector (e.g. EUR, USD, GBP, the exact list can differ)
+- When another currency is selected, all dashboard amounts (totals, upcoming payments, category breakdown, savings) are converted with fixed exchange rates ([US-18](#us-18))
 - Totals are calculated at full precision and rounded to 2 decimal places only when shown (e.g. a yearly plan of 100.00 € counts as 8.33 € per month)
-- The monthly total is labelled as an average ("avg. per month"), since yearly plans are spread over 12 months
 - Subscriptions still in a free trial are included at their after-trial price
 
 ### <a id="us-10"></a>US-10 See upcoming payments
@@ -224,6 +224,7 @@ A user story is **done** when:
 
 - An admin can add, rename and delete categories
 - Category names must be unique
+- Renaming a category changes it for all services that use it
 - A category that is used by any service (catalogue or custom) cannot be deleted (an error message explains why)
 - The predefined categories from [US-04](#us-04) can be renamed and deleted like any other
 
@@ -235,7 +236,7 @@ A user story is **done** when:
 
 - An admin can add, edit and delete catalogue services
 - The admin sees and manages only catalogue services, not users' custom services
-- Each service has a name, logo and category; the catalogue has no prices or billing cycles
+- Each service has a name, logo and category. The catalogue has no prices or billing cycles
 - Catalogue service names must be unique
 - A service that is used by subscriptions cannot be deleted (an error message explains why)
 
@@ -245,10 +246,8 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- The "add subscription" form lets me search and choose a catalogue service
-- Search matches part of the service name, ignoring upper/lower case
-- Choosing a service links my subscription to it; the name and category come from the catalogue service
-- The subscription shows the service's logo in my list
+- The "add subscription" form lets me choose a catalogue service from a list that shows each service's logo and name
+- Choosing a service links my subscription to it. The name and category come from the catalogue service
 - I always type the price and choose the billing cycle myself
 - I can still add a custom subscription that is not in the catalogue
 
@@ -258,9 +257,11 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
+- Only a shared subscription (max participants 2 or more, [US-04](#us-04)) can have invitations
 - The owner can invite another registered user by username or email
+- When all places are taken (members including the owner = max participants), the invite form is hidden
 - Inviting an unknown user, or yourself, shows an error message
-- The owner cannot invite someone who is already a member or has a pending invitation; someone who declined can be invited again
+- The owner cannot invite someone who is already a member or has a pending invitation. Someone who declined can be invited again
 - The invited user sees the pending invitation on their dashboard (service, owner, full price)
 - The owner sees the list of pending invitations
 - Only the owner can invite people to the subscription
@@ -272,10 +273,11 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - An invited user can accept or decline a pending invitation
+- Accepting shows an error message if all places in the plan are already taken
 - After accepting, the shared subscription appears in my list
 - After declining, the invitation disappears for me
-- After I accept or decline, the invitation leaves the owner's pending list; an accepted user shows in the plan's members
-- Members cannot edit or delete the shared subscription; only the owner can
+- After I accept or decline, the invitation leaves the owner's pending list. An accepted user shows in the plan's members
+- Members cannot edit or delete the shared subscription. Only the owner can
 - If the owner deletes the subscription, it disappears for all members
 
 ### <a id="us-23"></a>US-23 See the split of a shared subscription
@@ -289,7 +291,7 @@ A user story is **done** when:
 - Shares are in whole cents, and totals use each person's share (e.g. a 100.00 € yearly plan split 3 ways: a member's share is 33.33 € per year, shown as 2.78 € per month)
 - The owner and all members see the full split: the full price, every person in the plan and each person's share
 - Each person's dashboard totals count only their own share
-- In members' subscription lists and upcoming payments, the price shown is their own share
+- The subscription list shows both the full price and my share, and upcoming payments show my share
 - Pending and declined invitations are not part of the split
 
 ---
@@ -303,7 +305,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - The dashboard shows the monthly cost per category (e.g. Streaming, Music, Gym)
-- Each category also shows its percentage of the monthly total
+- Each category also shows a bar. The largest category has the full bar, and the other bars are scaled to it
 - Categories with no subscriptions are not shown
 - For shared subscriptions, only my own share counts ([US-23](#us-23))
 
@@ -324,7 +326,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- A logged-in user can open "Profile settings" from the navigation
+- A logged-in user can open the profile settings page by clicking their username in the header
 - The page shows my username, name, email and time zone
 - I can change my username, name, email and time zone
 - Username and email must stay unique (a duplicate shows an error message)
@@ -342,30 +344,6 @@ A user story is **done** when:
 - A wrong current password shows an error message
 - The new password follows the [US-01](#us-01) rules and must differ from the current one
 - After changing, I am logged out and can log in only with the new password
-
-### <a id="us-17"></a>US-17 Choose my currency
-
-**As a** user, **I want to** choose the currency I pay in, **so that** my prices are in my own currency.
-
-**Acceptance criteria**
-
-- Every user's currency is EUR until they change it
-- I can change my currency in my profile settings ([US-33](#us-33)); supported currencies: EUR, PLN, USD, GBP
-- A new subscription uses my currency at the moment I add it
-- Prices are never converted: changing my currency applies only to subscriptions I add afterwards, and the app tells me this before saving
-- A shared plan uses its owner's currency; members see their share in that currency (e.g. Bob (PLN) sees his share of Alice's plan in EUR)
-
-### <a id="us-37"></a>US-37 See individual and shared summaries
-
-**As a** user, **I want to** see my own subscriptions and my shared plans as two summaries, **so that** my totals are correct even when shared plans use another currency.
-
-**Acceptance criteria**
-
-- The dashboard shows two summaries instead of the single total from [US-08](#us-08), both following its monthly / yearly and rounding rules
-- Individual summary: subscriptions that are not shared with anyone
-- Shared summary: my share of every shared plan, both plans I own and plans I joined ([US-23](#us-23))
-- Amounts in different currencies are never added together; each currency is shown on its own line (e.g. Bob's shared summary: "10.00 € + 30.00 zł")
-- This one-line-per-currency rule applies to every total in the app (category breakdown, savings, spending chart) until [US-26](#us-26) is done
 
 ### <a id="us-30"></a>US-30 Leave a shared plan
 
@@ -400,8 +378,8 @@ A user story is **done** when:
 
 - The app asks for confirmation before cancelling
 - After cancelling, no more payments are expected: it is no longer included in totals, the category breakdown, upcoming payments, renewal highlights or trial warnings
-- It stays in my list as "Cancelled, ends on [date]" until the end of the period I already paid for (its next payment date), then moves to a separate "History" list that shows the date it ended
-- Only the owner can cancel a shared subscription; it is then no longer counted for members either
+- It moves straight away to a separate "Cancelled" tab on the subscriptions page. The tab shows the date it ends (the end of the period I already paid for, its next payment date)
+- Only the owner can cancel a shared subscription. It is then no longer counted for members either
 - The owner can reactivate a cancelled subscription: it counts in totals again, and its next payment date is recalculated from the original payment date ([US-11](#us-11))
 
 ### <a id="us-20"></a>US-20 See how much I saved since cancelling
@@ -411,7 +389,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - Each cancelled subscription shows "You saved X since cancelling"
-- Savings = price times the number of payments that would have happened from the end date on (the end date counts, because that payment was skipped; e.g. a 10.00 € monthly plan that ended on 5 Feb shows 20.00 € saved on 6 Mar)
+- Savings = price times the number of payments that would have happened from the end date on (the end date counts, because that payment was skipped. E.g. a 10.00 € monthly plan that ended on 5 Feb shows 20.00 € saved on 6 Mar)
 - For a shared subscription, savings use my own share instead of the full price
 - The dashboard shows the total savings across all cancelled subscriptions
 
@@ -425,7 +403,7 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- The split is equal by default ([US-23](#us-23)); the owner can switch to a custom split
+- The split is equal by default ([US-23](#us-23)). The owner can switch to a custom split
 - The owner sets a percentage for each accepted member
 - The owner's share is 100% minus the members' percentages
 - The members' percentages together cannot be more than 100%
@@ -439,7 +417,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - My payment history has one entry per past payment date, at the price I paid then
-- I can see a list of my past payments; each shows service, date, amount and currency
+- I can see a list of my past payments. Each shows service, date, amount and currency
 - For a shared subscription, each person's history shows their own share as the amount
 
 ### <a id="us-25"></a>US-25 See my spending over time
@@ -449,7 +427,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - A chart shows the total paid per month for the last 12 months, based on my payment history ([US-24](#us-24))
-- Amounts in different currencies follow the one-line-per-currency rule in [US-37](#us-37)
+- Amounts are converted to the currency selected on the dashboard ([US-08](#us-08))
 
 ### <a id="us-26"></a>US-26 See one combined summary in my currency
 
@@ -457,9 +435,9 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- The dashboard shows one summary that combines the individual and shared summaries ([US-37](#us-37))
+- The dashboard shows one summary of all my costs
 - Amounts in other currencies are converted to my currency with exchange rates from an external API (e.g. Frankfurter)
-- Exchange rates update automatically once a day; if the update fails, the last known rates are used
+- Exchange rates update automatically once a day. If the update fails, the last known rates are used
 - Converted amounts also show the original (e.g. "≈ 43.50 zł (10.00 €)")
 - Converted amounts follow the rounding rule in [US-08](#us-08) (full precision, rounded only when shown)
 - All other totals (category breakdown, savings, spending chart) are also converted and shown as one number
@@ -490,9 +468,9 @@ A user story is **done** when:
 
 **Acceptance criteria**
 
-- Shows the most popular services (by number of active subscriptions)
-- Popularity counts only subscriptions picked from the catalogue ([US-16](#us-16)); custom ones are not counted
-- Shows the average monthly spend per user (counting each user's own share of shared plans)
+- Shows the top 5 most popular services (by number of active subscriptions)
+- Popularity counts only subscriptions picked from the catalogue ([US-16](#us-16)). Custom ones are not counted
+- Shows the average monthly spend per user (counting each user's own share of shared plans). All accounts count as users, including the admin
 - Shows the total number of users and active subscriptions
 
 ### <a id="us-35"></a>US-35 Reset a forgotten password
@@ -502,7 +480,7 @@ A user story is **done** when:
 **Acceptance criteria**
 
 - The login page has a "Forgot password?" link where I enter my email
-- If the email belongs to an account, a reset link is sent to it; the page shows the same message either way (it doesn't reveal whether the email exists)
+- If the email belongs to an account, a reset link is sent to it. The page shows the same message either way (it doesn't reveal whether the email exists)
 - The reset link works only once and expires after 1 hour
 - The new password follows the [US-01](#us-01) rules
 
@@ -525,7 +503,7 @@ A user story is **done** when:
 
 - In profile settings I can delete my account after confirming with my password
 - All my subscriptions, custom services, payment history and invitations are deleted
-- Shared subscriptions I own are deleted for all members; for plans I'm a member of, the split is recalculated (as in [US-30](#us-30))
+- Shared subscriptions I own are deleted for all members. For plans I'm a member of, the split is recalculated (as in [US-30](#us-30))
 - After deleting, I'm logged out and can no longer log in
 
 ---
@@ -535,4 +513,6 @@ A user story is **done** when:
 - Automatic detection of subscriptions from bank data
 - Mobile app
 - Real payments between users (Subly only tracks who pays how much)
+- Each user choosing their own currency (was US-17, [#115](https://github.com/nkuprins/subly/issues/115)). The dashboard currency selector is used instead ([US-08](#us-08))
+- Separate individual and shared summaries with one line per currency (was US-37, [#118](https://github.com/nkuprins/subly/issues/118)). The dashboard shows one converted total instead ([US-08](#us-08))
 
